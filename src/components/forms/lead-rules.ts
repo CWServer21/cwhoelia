@@ -11,9 +11,15 @@ type Rule = {
 
 const REQUIRED = 'This field is required.';
 const isEmail = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
-/** Bangladeshi mobile numbers, with or without +880 */
-const isPhone = (v: string) =>
-  /^(?:\+?880|0)1[3-9]\d{8}$/.test(v.replace(/[\s-]/g, ''));
+/** Bangladeshi mobiles work with or without +880 */
+const BD_MOBILE = /^(?:(?:\+|00)?880|0)1[3-9]\d{8}$/;
+/** Everyone else adds a country code. +8801 is left to the stricter rule above. */
+const INTERNATIONAL = /^(?:\+|00)(?!8801)[1-9]\d{6,14}$/;
+const isPhone = (v: string) => {
+  if (/\p{L}/u.test(v)) return false;
+  const number = v.replace(/[^\d+]/g, '');
+  return BD_MOBILE.test(number) || INTERNATIONAL.test(number);
+};
 const isRoomCount = (v: string) => /^[1-9]\d{0,4}$/.test(v);
 
 const EMAIL: Rule = {
@@ -25,7 +31,8 @@ const EMAIL: Rule = {
 const PHONE: Rule = {
   max: 30,
   test: isPhone,
-  message: 'Please enter a valid mobile number, e.g. 01XXXXXXXXX.',
+  message:
+    'Please enter a valid phone number. Outside Bangladesh, start with your country code, e.g. +44 7700 900123.',
 };
 
 export const LEAD_RULES: Record<LeadKind, Record<string, Rule>> = {
