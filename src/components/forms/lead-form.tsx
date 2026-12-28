@@ -42,7 +42,7 @@ const FIELDS: Record<LeadKind, FieldDef[]> = {
       label: 'Phone',
       type: 'tel',
       autoComplete: 'tel',
-      placeholder: '01XXXXXXXXX',
+      placeholder: '+880 1XXX XXXXXX',
     },
     {
       name: 'email',
@@ -61,7 +61,7 @@ const FIELDS: Record<LeadKind, FieldDef[]> = {
       label: 'Phone',
       type: 'tel',
       autoComplete: 'tel',
-      placeholder: '01XXXXXXXXX',
+      placeholder: '+880 1XXX XXXXXX',
     },
     { name: 'subject', label: 'Subject' },
   ],

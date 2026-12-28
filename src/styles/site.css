@@ -231,8 +231,11 @@ h3{font-size:21px;line-height:1.3}
 fieldset.field{border:0}
 .checks{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .checks label{display:flex;align-items:center;gap:8px;border:1px solid #D5D9E8;border-radius:999px;padding:10px 16px;font-weight:500;font-size:14px;color:var(--text);background:var(--paper);cursor:pointer;min-height:44px}
-.checks input{accent-color:var(--navy);width:16px;height:16px}
+.checks input{accent-color:var(--navy);width:16px;height:16px;min-height:0;padding:0;flex:none}
+.checks input:focus{outline:0}
+.checks label:has(input:focus-visible){outline:3px solid var(--orange);outline-offset:2px}
 .checks label:has(input:checked){background:var(--navy);border-color:var(--navy);color:#fff}
+.checks input:checked{accent-color:#fff}
 .hp{position:absolute;left:-9999px}
 .form-msg{display:none;text-align:center;padding:30px 10px}
 .form-msg .ico{margin:0 auto 16px;width:64px;height:64px}
@@ -394,13 +397,12 @@ form .btn{margin-top:22px}
 .hs-nav em{font-style:normal;background:#2E5B45;color:#fff;padding:5px 12px;border-radius:999px;font-weight:700}
 .hs-hero{height:178px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.5)),linear-gradient(135deg,#86AE91,#2E5A48);display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:#fff;position:relative}
 .hs-hero b{font-family:var(--serif);font-size:21px}
-.hs-hero .slot{position:absolute;right:12px;top:12px;font-size:9px;background:rgba(255,255,255,.2);padding:3px 8px;border-radius:5px}
 .hs-bar{margin:-16px 16px 0;position:relative;background:#fff;border-radius:9px;box-shadow:0 8px 20px rgba(0,0,0,.12);display:grid;grid-template-columns:1fr 1fr 1fr auto;font-size:9.5px;overflow:hidden}
 .hs-bar div{padding:8px 11px;border-right:1px solid #EEE;color:#2A3B30;font-weight:700}
 .hs-bar div small{display:block;color:#6A7089;font-weight:500;font-size:8.5px}
 .hs-bar .go{background:#2E5B45;color:#fff;display:flex;align-items:center;border:0;padding:0 14px}
 .hs-rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:16px;background:#F7F5F0}
-.hs-rooms div{background:#fff;border-radius:8px;overflow:hidden;font-size:9.5px}
+.hs-rooms>div{background:#fff;border-radius:8px;overflow:hidden;font-size:9.5px}
 .hs-rooms .im{height:54px}
 .hs-rooms p{padding:6px 8px;color:#2A3B30;font-weight:700}
 .hs-rooms p small{display:block;color:#6A7089;font-weight:500}

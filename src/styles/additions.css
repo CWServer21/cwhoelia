@@ -268,7 +268,35 @@ div.map {
   margin-top: 28px;
 }
 
+/* Links are at least 24px high, so they are easy to tap */
+.more,
+.map a {
+  min-height: 24px;
+}
+.map a:not(.btn) {
+  display: inline-flex;
+  align-items: center;
+}
+.fbottom {
+  align-items: center;
+}
+.site-footer li a,
+.fbottom a {
+  display: inline-block;
+  padding: 4px 0;
+}
+.site-footer li {
+  margin-bottom: 1px;
+}
+.site-footer li:not(:has(a)) {
+  padding: 4px 0;
+}
+
 @media (max-width: 1023px) {
+  .pms-show,
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .arch-auto {
     grid-auto-flow: row;
     grid-template-columns: repeat(2, 1fr);
@@ -288,5 +316,11 @@ div.map {
   .soon-card,
   .channel {
     align-items: flex-start;
+  }
+}
+/* The smallest phones */
+@media (max-width: 359px) {
+  .pms-r {
+    grid-template-columns: 1fr;
   }
 }

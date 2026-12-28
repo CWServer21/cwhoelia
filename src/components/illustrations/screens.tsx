@@ -16,7 +16,6 @@ export function HotelSite() {
         <em>Book Now</em>
       </div>
       <div className="hs-hero">
-        <span className="slot">Hotel hero photo</span>
         <small style={{ opacity: 0.85 }}>Sreemangal · Tea gardens</small>
         <b>Wake up among the tea hills</b>
       </div>
