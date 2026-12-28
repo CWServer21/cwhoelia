@@ -1,0 +1,203 @@
+{
+  "root": {
+    "props": {
+      "title": "Hotel, Resort & Apartment Software – CWHotelia",
+      "description": "One platform for city hotels, resorts, serviced apartments and hotel groups.",
+      "shareTitle": "One platform, shaped to your property",
+      "shareDescription": "Whether you run a city hotel, a resort, serviced apartments, a group of properties or a travel business, CWHotelia adapts to the way you work.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-solutions-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Solutions",
+            "href": ""
+          }
+        ],
+        "eyebrow": "",
+        "heading": "One platform, shaped to your property",
+        "lead": "Whether you run a city hotel, a resort, serviced apartments, a group of properties or a travel business, CWHotelia adapts to the way you work.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "SolutionCards",
+      "props": {
+        "id": "SolutionCards-solutions-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "",
+        "heading": "",
+        "lead": "",
+        "columns": "two",
+        "items": [
+          {
+            "icon": "city",
+            "tone": "orange",
+            "title": "A faster front desk, fuller rooms",
+            "text": "Quick check-in, live room status and channel sync that keep every room working.",
+            "audience": "City Hotels",
+            "products": [
+              {
+                "text": "PMS"
+              },
+              {
+                "text": "Hotel Website"
+              },
+              {
+                "text": "Booking Engine"
+              },
+              {
+                "text": "Channel Manager"
+              }
+            ],
+            "linkLabel": "",
+            "href": "",
+            "look": "plain"
+          },
+          {
+            "icon": "palm",
+            "tone": "green",
+            "title": "Rooms, dining and leisure, connected",
+            "text": "Run rooms, restaurants, cafés, spa and pool from one platform, with every charge posted to the guest's room.",
+            "audience": "Resorts",
+            "products": [
+              {
+                "text": "PMS"
+              },
+              {
+                "text": "Restaurant POS"
+              },
+              {
+                "text": "Hotel Website"
+              },
+              {
+                "text": "Mobile App"
+              }
+            ],
+            "linkLabel": "",
+            "href": "",
+            "look": "plain"
+          },
+          {
+            "icon": "apartment",
+            "tone": "navy",
+            "title": "Long stays, simply managed",
+            "text": "Nightly charges, multiple folios and company billing built for extended stays.",
+            "audience": "Serviced Apartments",
+            "products": [
+              {
+                "text": "PMS"
+              },
+              {
+                "text": "Hotel Website"
+              },
+              {
+                "text": "Booking Engine"
+              }
+            ],
+            "linkLabel": "",
+            "href": "",
+            "look": "plain"
+          },
+          {
+            "icon": "towers",
+            "tone": "orange",
+            "title": "Many properties, one view",
+            "text": "Several properties under one login, with reports for each property and the whole group.",
+            "audience": "Hotel Groups",
+            "products": [
+              {
+                "text": "PMS"
+              },
+              {
+                "text": "Channel Manager"
+              },
+              {
+                "text": "HR & Payroll"
+              }
+            ],
+            "linkLabel": "",
+            "href": "",
+            "look": "plain"
+          },
+          {
+            "icon": "pos",
+            "tone": "orange",
+            "title": "Fast service, full control",
+            "text": "A POS for standalone restaurants, cafés and bars, with kitchen display and cash control.",
+            "audience": "Restaurants & Cafés",
+            "products": [
+              {
+                "text": "PMS"
+              },
+              {
+                "text": "Restaurant POS module"
+              }
+            ],
+            "linkLabel": "",
+            "href": "",
+            "look": "plain"
+          },
+          {
+            "icon": "bolt",
+            "tone": "orange",
+            "title": "Tell us about your property",
+            "text": "We’ll recommend the right mix of products for you.",
+            "audience": "Not sure?",
+            "products": [],
+            "linkLabel": "Book a Demo",
+            "href": "/demo",
+            "look": "highlight"
+          },
+          {
+            "icon": "plane",
+            "tone": "orange",
+            "title": "Your own hotel booking marketplace",
+            "text": "Launch a multi-property booking platform for hotels, resorts and tours, with your own apps, partners and commissions.",
+            "audience": "Travel Businesses",
+            "products": [
+              {
+                "text": "Hotel Booking Marketplace"
+              },
+              {
+                "text": "Mobile App"
+              }
+            ],
+            "linkLabel": "See Marketplace",
+            "href": "/marketplace",
+            "look": "wide"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-solutions-3",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

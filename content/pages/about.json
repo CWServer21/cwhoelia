@@ -1,0 +1,104 @@
+{
+  "root": {
+    "props": {
+      "title": "About CWHotelia – Codeware Limited",
+      "description": "CWHotelia is built and supported by Codeware Limited in Dhaka, designed around real daily hotel work.",
+      "shareTitle": "Hospitality technology, built around real hotel work",
+      "shareDescription": "CWHotelia is developed by Codeware Limited, a software company based in Dhaka, Bangladesh.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-about-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "About",
+            "href": ""
+          }
+        ],
+        "eyebrow": "",
+        "heading": "Hospitality technology, built around real hotel work",
+        "lead": "CWHotelia is developed by Codeware Limited, a software company based in Dhaka, Bangladesh. We build every feature around the daily work of hotel teams, from the first online search to the night audit, and we implement, train and support every property ourselves.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Mission",
+      "props": {
+        "id": "Mission-about-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "missionLabel": "Our mission",
+        "mission": "To give every hotel, from a single property to a group, one connected platform to sell, run and grow its business.",
+        "aboutLabel": "Who we are",
+        "aboutTitle": "Codeware Limited, Dhaka",
+        "aboutText": "A local team designs, builds, implements and supports CWHotelia, side by side with front office, outlet, housekeeping and accounts teams."
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-about-3",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Values",
+        "heading": "What we stand for",
+        "lead": "",
+        "columns": "four",
+        "items": [
+          {
+            "icon": "front-desk",
+            "tone": "orange",
+            "title": "Built for hotels",
+            "text": "Every screen is shaped around the daily work of hotel teams."
+          },
+          {
+            "icon": "layers",
+            "tone": "navy",
+            "title": "Connected by design",
+            "text": "One set of data across every product, with nothing typed twice."
+          },
+          {
+            "icon": "shield",
+            "tone": "green",
+            "title": "Transparent and secure",
+            "text": "Role-based access, approvals and a complete audit trail."
+          },
+          {
+            "icon": "heart",
+            "tone": "orange",
+            "title": "Close to our customers",
+            "text": "We implement, train and support every property ourselves."
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-about-4",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

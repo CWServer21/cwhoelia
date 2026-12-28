@@ -1,0 +1,45 @@
+{
+  "root": {
+    "props": {
+      "title": "Privacy Policy – CWHotelia",
+      "description": "Privacy Policy for CWHotelia by Codeware Limited.",
+      "shareTitle": "Privacy Policy",
+      "shareDescription": "Privacy Policy",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-privacy-policy-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Privacy Policy",
+            "href": ""
+          }
+        ],
+        "eyebrow": "",
+        "heading": "Privacy Policy",
+        "lead": "To be provided by Codeware Limited’s legal team.",
+        "buttons": []
+      }
+    },
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-privacy-policy-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "content": "<p>[Placeholder: the full text will be added before launch.]</p>"
+      }
+    }
+  ],
+  "zones": {}
+}

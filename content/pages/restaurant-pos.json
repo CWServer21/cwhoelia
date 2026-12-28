@@ -1,0 +1,220 @@
+{
+  "root": {
+    "props": {
+      "title": "Restaurant POS for Hotels and Restaurants – CWHotelia",
+      "description": "A restaurant POS with tables, kitchen display, split payments, charge to room and cash control.",
+      "shareTitle": "Fast service and full control in every outlet",
+      "shareDescription": "A POS for hotel restaurants, cafés, bars, spa and room service, and for standalone restaurants too.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-restaurant-pos-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "PMS",
+            "href": "/pms"
+          },
+          {
+            "label": "Restaurant POS",
+            "href": ""
+          }
+        ],
+        "eyebrow": "PMS module · Restaurant POS",
+        "heading": "Fast service and full control in every outlet",
+        "lead": "A POS for hotel restaurants, cafés, bars, spa and room service, and for standalone restaurants too. Take orders fast, send them to the kitchen, and charge bills to the guest’s room.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "See Features",
+            "href": "#ordering",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "pos",
+        "image": null
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-restaurant-pos-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "",
+        "heading": "",
+        "lead": "",
+        "columns": "three",
+        "items": [
+          {
+            "icon": "bolt",
+            "tone": "orange",
+            "title": "Faster service",
+            "text": "Visual menu, quick search and one-tap payment keep tables moving."
+          },
+          {
+            "icon": "receipt",
+            "tone": "navy",
+            "title": "Every taka recorded",
+            "text": "Shift floats, cash counts and manager approvals for voids and discounts."
+          },
+          {
+            "icon": "building",
+            "tone": "green",
+            "title": "Connected to the PMS",
+            "text": "Charge bills to the guest’s room; sales reduce stock automatically."
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-restaurant-pos-3",
+        "anchor": "ordering",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Ordering",
+        "heading": "Fast for staff, clear for guests",
+        "lead": "A visual menu with categories, modifiers and combos, for every order type.",
+        "art": "floorPlan",
+        "items": [
+          {
+            "title": "Every Outlet",
+            "text": "Restaurants, cafés, bars, spa and room service, each with its own terminals.",
+            "badge": ""
+          },
+          {
+            "title": "Every Order Type",
+            "text": "Dine-in, takeaway and room service from one screen.",
+            "badge": ""
+          },
+          {
+            "title": "Visual Menu",
+            "text": "Categories, items, modifiers and combos, with photos.",
+            "badge": ""
+          },
+          {
+            "title": "Quick Search",
+            "text": "Find items by name, item code or barcode.",
+            "badge": ""
+          },
+          {
+            "title": "Tables",
+            "text": "Floor-plan tables show which tables are free or busy.",
+            "badge": ""
+          },
+          {
+            "title": "Self-Ordering",
+            "text": "Guest self-ordering, switched on when you are ready.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-restaurant-pos-4",
+        "anchor": "kitchen",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Kitchen & payments",
+        "heading": "From order to kitchen to bill",
+        "lead": "Orders reach the kitchen at once, and bills are settled any way the guest likes.",
+        "art": "posOrder",
+        "items": [
+          {
+            "title": "Kitchen Tickets",
+            "text": "Printed kitchen tickets for each station.",
+            "badge": ""
+          },
+          {
+            "title": "Kitchen Display (KDS)",
+            "text": "Track each item on a kitchen screen.",
+            "badge": ""
+          },
+          {
+            "title": "Flexible Payment",
+            "text": "Quick Pay, split payment, cash, card and mobile wallet.",
+            "badge": ""
+          },
+          {
+            "title": "Charge to Room",
+            "text": "Post the bill to an in-house guest’s folio.",
+            "badge": ""
+          },
+          {
+            "title": "Tax & Service Charge",
+            "text": "VAT, service charge and rounding set once.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-restaurant-pos-5",
+        "anchor": "control",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Control & stock",
+        "heading": "Know where every taka and item went",
+        "lead": "Cash control, approvals and stock that moves with every sale.",
+        "art": "stock",
+        "items": [
+          {
+            "title": "Cash Control",
+            "text": "Opening float, cash count and over/short for every shift.",
+            "badge": ""
+          },
+          {
+            "title": "Manager Approval",
+            "text": "Voids, discounts and complimentary orders need a manager’s PIN.",
+            "badge": ""
+          },
+          {
+            "title": "Linked Stock",
+            "text": "Menu items reduce outlet stock automatically with each sale.",
+            "badge": ""
+          },
+          {
+            "title": "POS Reports",
+            "text": "Sales, items, payments, VAT and void reports.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-restaurant-pos-6",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

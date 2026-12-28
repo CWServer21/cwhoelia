@@ -1,0 +1,50 @@
+{
+  "root": {
+    "props": {
+      "title": "Contact Us – CWHotelia",
+      "description": "Talk to our team about your property by phone, email or WhatsApp.",
+      "shareTitle": "Let's talk about your property",
+      "shareDescription": "Questions about CWHotelia, pricing or a demo? Our team is here to help.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-contact-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Contact",
+            "href": ""
+          }
+        ],
+        "eyebrow": "",
+        "heading": "Let's talk about your property",
+        "lead": "Questions about CWHotelia, pricing or a demo? Our team is here to help.",
+        "buttons": []
+      }
+    },
+    {
+      "type": "ContactSection",
+      "props": {
+        "id": "ContactSection-contact-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "tightTop",
+        "hours": "Sunday to Thursday, [hours]",
+        "mapQuery": "Baitul Aman Housing Society Road 12 Adabor Dhaka 1207",
+        "formHeading": "Send us a message",
+        "submitLabel": "Send Message",
+        "successTitle": "Thank you",
+        "successText": "Your message has been sent. Our team will get back to you soon."
+      }
+    }
+  ],
+  "zones": {}
+}

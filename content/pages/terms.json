@@ -1,0 +1,45 @@
+{
+  "root": {
+    "props": {
+      "title": "Terms of Service – CWHotelia",
+      "description": "Terms of Service for CWHotelia by Codeware Limited.",
+      "shareTitle": "Terms of Service",
+      "shareDescription": "Terms of Service",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-terms-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Terms of Service",
+            "href": ""
+          }
+        ],
+        "eyebrow": "",
+        "heading": "Terms of Service",
+        "lead": "To be provided by Codeware Limited’s legal team.",
+        "buttons": []
+      }
+    },
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-terms-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "content": "<p>[Placeholder: the full text will be added before launch.]</p>"
+      }
+    }
+  ],
+  "zones": {}
+}

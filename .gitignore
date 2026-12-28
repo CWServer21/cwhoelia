@@ -1,0 +1,13 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets and runtime data (published edits, uploads, enquiries)
+.env*
+!.env.example
+.data/
+
+# Lighthouse output
+reports/
+.DS_Store

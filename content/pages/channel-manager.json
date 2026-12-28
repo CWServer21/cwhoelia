@@ -1,0 +1,185 @@
+{
+  "root": {
+    "props": {
+      "title": "Hotel Channel Manager – CWHotelia",
+      "description": "Keep rates, availability and bookings in sync across every channel from one inventory and avoid overbooking.",
+      "shareTitle": "One inventory. Every channel. No double bookings.",
+      "shareDescription": "Connect CWHotelia PMS to your online sales channels and keep rates, availability and bookings in sync automatically, around the clock.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-channel-manager-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "PMS",
+            "href": "/pms"
+          },
+          {
+            "label": "Channel Manager",
+            "href": ""
+          }
+        ],
+        "eyebrow": "PMS module · Integrated Channel Manager",
+        "heading": "One inventory. Every channel. No double bookings.",
+        "lead": "Connect CWHotelia PMS to your online sales channels and keep rates, availability and bookings in sync automatically, around the clock.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "See Connected Channels",
+            "href": "#channels",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "syncHub",
+        "image": null
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-channel-manager-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Benefits",
+        "heading": "Sell more, with less work",
+        "lead": "",
+        "columns": "three",
+        "items": [
+          {
+            "icon": "shield",
+            "tone": "orange",
+            "title": "Sell everywhere, safely",
+            "text": "Every channel sells from one room inventory, which prevents overbooking."
+          },
+          {
+            "icon": "clock",
+            "tone": "navy",
+            "title": "Save hours every day",
+            "text": "Update rates once in the PMS instead of on every site."
+          },
+          {
+            "icon": "bolt",
+            "tone": "green",
+            "title": "Never miss a booking",
+            "text": "Channel bookings arrive in the PMS automatically, ready for the front desk."
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureList",
+      "props": {
+        "id": "FeatureList-channel-manager-3",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Features",
+        "heading": "Everything stays in step",
+        "lead": "",
+        "items": [
+          {
+            "title": "Availability Sync",
+            "text": "Availability updates on every connected channel after each booking, cancellation or room block.",
+            "badge": ""
+          },
+          {
+            "title": "Rate Sync",
+            "text": "Rates set in the PMS are sent by date, room type and rate plan.",
+            "badge": ""
+          },
+          {
+            "title": "Restriction Sync",
+            "text": "Minimum and maximum stay, stop sell, and closed to arrival or departure travel with the rates.",
+            "badge": ""
+          },
+          {
+            "title": "Automatic Booking Delivery",
+            "text": "Channel bookings become PMS reservations with guest, room, dates, rate and payment details.",
+            "badge": ""
+          },
+          {
+            "title": "Modifications & Cancellations",
+            "text": "Changes made on a channel update the reservation automatically.",
+            "badge": ""
+          },
+          {
+            "title": "Room & Rate Mapping",
+            "text": "Each room type and rate plan is linked to its match on the channel.",
+            "badge": ""
+          },
+          {
+            "title": "Self-Service Connection",
+            "text": "Channels are connected and mapped from the screen, with no technical work.",
+            "badge": ""
+          },
+          {
+            "title": "Sync Log",
+            "text": "A record of every update sent and booking received, with date, time and status.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "StatusCards",
+      "props": {
+        "id": "StatusCards-channel-manager-4",
+        "anchor": "channels",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Channels",
+        "heading": "Where you can sell",
+        "lead": "",
+        "dashed": false,
+        "items": [
+          {
+            "icon": "globe",
+            "tone": "green",
+            "title": "Booking Engine",
+            "text": "Live today, with rates, availability and bookings in sync.",
+            "tag": "Connected",
+            "status": "ok"
+          },
+          {
+            "icon": "sync",
+            "tone": "navy",
+            "title": "Leading online travel agencies and booking channels",
+            "text": "More channels are on the way.",
+            "tag": "Coming soon",
+            "status": "soon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-channel-manager-5",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

@@ -1,0 +1,179 @@
+{
+  "root": {
+    "props": {
+      "title": "Security & Support – CWHotelia",
+      "description": "Role-based access, approvals and a full audit trail, with implementation, training and local support.",
+      "shareTitle": "Secure by design. Supported by people who know hotels.",
+      "shareDescription": "Your data is protected with role-based access and a complete audit trail, and our team is with you from setup to everyday operations.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-security-support-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Security & Support",
+            "href": ""
+          }
+        ],
+        "eyebrow": "",
+        "heading": "Secure by design. Supported by people who know hotels.",
+        "lead": "Your data is protected with role-based access and a complete audit trail, and our team is with you from setup to everyday operations.",
+        "buttons": [
+          {
+            "label": "Talk to Our Team",
+            "href": "/contact",
+            "variant": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-security-support-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Security & data protection",
+        "heading": "Your data, under control",
+        "lead": "",
+        "columns": "three",
+        "items": [
+          {
+            "icon": "key",
+            "tone": "orange",
+            "title": "Secure Access",
+            "text": "Secure session sign-in, with each user's access set by role."
+          },
+          {
+            "icon": "shield",
+            "tone": "navy",
+            "title": "Controlled Actions",
+            "text": "Voids, fee changes, rate overrides and large discounts need an authorized user or a manager PIN."
+          },
+          {
+            "icon": "list",
+            "tone": "green",
+            "title": "Complete Audit Trail",
+            "text": "Every action recorded with the user, date and time."
+          },
+          {
+            "icon": "receipt",
+            "tone": "orange",
+            "title": "Financial Integrity",
+            "text": "Financial records are never deleted; corrections are voided and kept in history."
+          },
+          {
+            "icon": "cloud",
+            "tone": "navy",
+            "title": "Modern Cloud Platform",
+            "text": "Built on proven, widely supported technology and hosted in the cloud."
+          },
+          {
+            "icon": "database",
+            "tone": "green",
+            "title": "Data Backup",
+            "text": "[Confirm backup frequency and data location with the technical team.]"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Steps",
+      "props": {
+        "id": "Steps-security-support-3",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Implementation",
+        "heading": "A guided path from setup to go-live",
+        "lead": "",
+        "items": [
+          {
+            "title": "Discovery",
+            "text": "We learn how your property and departments work."
+          },
+          {
+            "title": "Configuration",
+            "text": "Our team sets up rooms, rates, policies, outlets, users and roles."
+          },
+          {
+            "title": "Data migration",
+            "text": "Guests, items and opening balances are imported."
+          },
+          {
+            "title": "Training",
+            "text": "Role-based training for front office, outlets, housekeeping and accounts."
+          },
+          {
+            "title": "Go-live",
+            "text": "Our team supports you on site or online during the first days."
+          },
+          {
+            "title": "Continuous improvement",
+            "text": "New features are switched on as your team is ready."
+          }
+        ]
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-security-support-4",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Support",
+        "heading": "We’re here when you need us",
+        "lead": "",
+        "columns": "four",
+        "items": [
+          {
+            "icon": "whatsapp",
+            "tone": "orange",
+            "title": "Support Channels",
+            "text": "Phone, email and WhatsApp."
+          },
+          {
+            "icon": "clock",
+            "tone": "navy",
+            "title": "Support Hours",
+            "text": "[Days and hours]"
+          },
+          {
+            "icon": "bolt",
+            "tone": "green",
+            "title": "Response Time",
+            "text": "[Target response time]"
+          },
+          {
+            "icon": "refresh",
+            "tone": "orange",
+            "title": "Updates",
+            "text": "Regular product updates included, with no reinstallation."
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-security-support-5",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

@@ -1,0 +1,499 @@
+{
+  "root": {
+    "props": {
+      "title": "Cloud Hotel PMS Software – CWHotelia",
+      "description": "Reservations, front desk, billing, housekeeping, POS, inventory and reports in one cloud hotel PMS. No installation needed.",
+      "shareTitle": "Every department of your property, in one system",
+      "shareDescription": "Reservations, front desk, billing, housekeeping, restaurants, inventory and reports, connected in real time, so your team spends less time on admin and more time with guests.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-pms-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "PMS",
+            "href": ""
+          }
+        ],
+        "eyebrow": "Operate",
+        "heading": "Every department of your property, in one system",
+        "lead": "Front desk, housekeeping, asset management, restaurant POS, HR & payroll and an integrated channel manager, all in one PMS and connected in real time.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "See All Features",
+            "href": "#front-office",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "stayView",
+        "image": null
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-pms-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "compact",
+        "eyebrow": "",
+        "heading": "",
+        "lead": "",
+        "columns": "three",
+        "items": [
+          {
+            "icon": "bolt",
+            "tone": "orange",
+            "title": "Faster front desk",
+            "text": "Check guests in, move rooms and settle bills in a few clicks."
+          },
+          {
+            "icon": "receipt",
+            "tone": "navy",
+            "title": "Accurate billing",
+            "text": "Every charge and payment is recorded on the folio; corrections are voided, never deleted."
+          },
+          {
+            "icon": "eye",
+            "tone": "green",
+            "title": "Full visibility",
+            "text": "Live room status, occupancy and revenue for managers and owners."
+          }
+        ]
+      }
+    },
+    {
+      "type": "ModuleCards",
+      "props": {
+        "id": "ModuleCards-pms-3",
+        "anchor": "modules",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Inside the PMS",
+        "heading": "One system, every department",
+        "lead": "Each module shares the same rooms, guests and bills. Click a module to learn more.",
+        "items": [
+          {
+            "icon": "front-desk",
+            "tone": "orange",
+            "title": "Front Desk",
+            "text": "Reservations, Stay View, check-in, check-out, billing and night audit.",
+            "href": "#front-office",
+            "badge": ""
+          },
+          {
+            "icon": "refresh",
+            "tone": "green",
+            "title": "Housekeeping",
+            "text": "Room status, cleaning and repair tasks, and lost & found.",
+            "href": "#housekeeping",
+            "badge": ""
+          },
+          {
+            "icon": "box",
+            "tone": "navy",
+            "title": "Asset Management",
+            "text": "Track furniture, equipment and other hotel assets. Full details coming soon.",
+            "href": "",
+            "badge": "Coming soon"
+          },
+          {
+            "icon": "pos",
+            "tone": "orange",
+            "title": "Restaurant POS",
+            "text": "Orders, kitchen tickets and payments for every outlet, with charge to room.",
+            "href": "/restaurant-pos",
+            "badge": ""
+          },
+          {
+            "icon": "people",
+            "tone": "navy",
+            "title": "HR & Payroll",
+            "text": "Staff, shifts, attendance, leave and monthly payroll.",
+            "href": "/hr-payroll",
+            "badge": ""
+          },
+          {
+            "icon": "sync",
+            "tone": "green",
+            "title": "Integrated Channel Manager",
+            "text": "Rates, availability and bookings in sync across every channel.",
+            "href": "/channel-manager",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-pms-4",
+        "anchor": "front-office",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Front Office",
+        "heading": "A booking on one screen, a stay in a few clicks",
+        "lead": "Book, check in and change any stay from one menu, with every action kept in the audit trail.",
+        "art": "arrivals",
+        "items": [
+          {
+            "title": "Front Office Dashboard",
+            "text": "Today's arrivals, departures, in-house guests, room status and occupancy at a glance.",
+            "badge": ""
+          },
+          {
+            "title": "Room Status Board",
+            "text": "A live board of every room by status, floor and room type, with one-click daily reports.",
+            "badge": ""
+          },
+          {
+            "title": "Stay View",
+            "text": "Every room by date in Timeline or Room Grid view, with room assignment from the calendar.",
+            "badge": ""
+          },
+          {
+            "title": "Reservations",
+            "text": "Single, multi-room and group reservations with guests, rate plans, discounts, billing and advance payment.",
+            "badge": ""
+          },
+          {
+            "title": "Quick Reservation",
+            "text": "A short form for fast bookings and instant walk-in check-in.",
+            "badge": ""
+          },
+          {
+            "title": "Day Use",
+            "text": "Hourly and same-day stays at hourly rates.",
+            "badge": ""
+          },
+          {
+            "title": "Room Operations",
+            "text": "Check-in, amend stay, room move, room exchange, assign and unassign, cancellation, no-show and void, from one menu.",
+            "badge": ""
+          },
+          {
+            "title": "Automation",
+            "text": "Scheduled room assignment, check-in, check-out and night audit, each logged with its result.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-pms-5",
+        "anchor": "billing",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Billing & Cashiering",
+        "heading": "Every stay in one folio",
+        "lead": "Charges, payments and corrections on one bill. Wrong entries are voided, never deleted.",
+        "art": "folio",
+        "items": [
+          {
+            "title": "Guest Folio",
+            "text": "A complete record of every charge, payment and correction, per room and per group.",
+            "badge": ""
+          },
+          {
+            "title": "Payments",
+            "text": "Cash, bank, mobile wallet and company credit, with optional payment surcharges.",
+            "badge": ""
+          },
+          {
+            "title": "Extra Charges",
+            "text": "Laundry, transport, minibar and more, posted once or as a nightly charge.",
+            "badge": ""
+          },
+          {
+            "title": "Discounts & Adjustments",
+            "text": "Fixed or flexible discounts and authorized corrections, controlled by permission.",
+            "badge": ""
+          },
+          {
+            "title": "Multiple Folios",
+            "text": "Separate personal and company bills within one stay.",
+            "badge": ""
+          },
+          {
+            "title": "Transfer, Split & Cut Folio",
+            "text": "Move balances and charges between folios and reservations.",
+            "badge": ""
+          },
+          {
+            "title": "Invoicing",
+            "text": "Individual and group invoices, printed or sent.",
+            "badge": ""
+          },
+          {
+            "title": "Night Audit",
+            "text": "Guided business-day closing, run manually or automatically.",
+            "badge": ""
+          },
+          {
+            "title": "Guest & Company Ledgers",
+            "text": "Outstanding balances and aging for guests, companies and travel agents.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-pms-6",
+        "anchor": "revenue",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Revenue & Property Setup",
+        "heading": "Rates and rooms, date by date",
+        "lead": "Set up the property once, then control prices and availability for every date.",
+        "art": "rateCalendar",
+        "items": [
+          {
+            "title": "Guided Onboarding",
+            "text": "A new property is ready to sell after 11 guided setup steps.",
+            "badge": ""
+          },
+          {
+            "title": "Room Types & Rooms",
+            "text": "Occupancy, beds, photos and amenities, with rooms generated automatically.",
+            "badge": ""
+          },
+          {
+            "title": "Rate Plans",
+            "text": "Master, derived and independent rate plans with meal plans, add-ons and stay restrictions.",
+            "badge": ""
+          },
+          {
+            "title": "Rates & Availability",
+            "text": "Rates and inventory by date, with minimum and maximum stay, stop sell, and closed to arrival or departure.",
+            "badge": ""
+          },
+          {
+            "title": "Policies & Taxes",
+            "text": "Cancellation, no-show and hotel policies; fixed or slab-based taxes, inclusive or exclusive.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-pms-7",
+        "anchor": "housekeeping",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Guests & Housekeeping",
+        "heading": "Ready rooms, in step with the front desk",
+        "lead": "Guest records and housekeeping share one live view of every room.",
+        "art": "housekeeping",
+        "items": [
+          {
+            "title": "Guest Profiles",
+            "text": "Contact details, identity documents, stay history and foreign guest registration.",
+            "badge": ""
+          },
+          {
+            "title": "Companies & Travel Agents",
+            "text": "Corporate billing, credit limits and commission tracking.",
+            "badge": ""
+          },
+          {
+            "title": "Housekeeping Board",
+            "text": "Clean, dirty and inspected status for every room, in step with the front desk.",
+            "badge": ""
+          },
+          {
+            "title": "Maintenance & Tasks",
+            "text": "Out-of-order blocks and cleaning or repair tasks with priority and due time.",
+            "badge": ""
+          },
+          {
+            "title": "Lost & Found",
+            "text": "Found items recorded and returned to their owners.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-pms-8",
+        "anchor": "pos",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Restaurant & Outlets (POS)",
+        "heading": "One POS for every outlet",
+        "lead": "Fast ordering for staff, and every bill can go straight to the guest’s room.",
+        "art": "posOrder",
+        "items": [
+          {
+            "title": "Every Outlet",
+            "text": "Restaurants, cafés, bars, spa and room service, each with its own terminals.",
+            "badge": ""
+          },
+          {
+            "title": "Fast Ordering",
+            "text": "Dine-in, takeaway and room service, with search by category, name, item code or barcode.",
+            "badge": ""
+          },
+          {
+            "title": "Kitchen Orders",
+            "text": "Printed kitchen tickets or a kitchen display that tracks each item.",
+            "badge": ""
+          },
+          {
+            "title": "Flexible Payment",
+            "text": "Quick Pay, split payment and charge to the guest's room.",
+            "badge": ""
+          },
+          {
+            "title": "Cash Control",
+            "text": "Opening float, cash count and over/short for every shift.",
+            "badge": ""
+          },
+          {
+            "title": "Tables & Self-Ordering",
+            "text": "Floor-plan tables and guest self-ordering, switched on when you are ready.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-pms-9",
+        "anchor": "inventory",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Inventory",
+        "heading": "Every item, from purchase to plate",
+        "lead": "Purchases, deliveries and sales move stock automatically, with every movement on record.",
+        "art": "stock",
+        "items": [
+          {
+            "title": "Central Purchasing",
+            "text": "Purchases into one main store, from a supplier or as an open purchase.",
+            "badge": ""
+          },
+          {
+            "title": "Delivery Notes",
+            "text": "Documented transfers to outlets and departments such as Housekeeping and the pool.",
+            "badge": ""
+          },
+          {
+            "title": "Outlet Stock",
+            "text": "Each outlet keeps its own stock; linked menu items reduce stock automatically with each sale.",
+            "badge": ""
+          },
+          {
+            "title": "Stock Valuation",
+            "text": "Weighted average cost, low stock alerts and a complete stock movement history.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-pms-10",
+        "anchor": "reports",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Reports & Control",
+        "heading": "Clear numbers, full control",
+        "lead": "Reports for every team, with access and approvals set by role.",
+        "art": "revenue",
+        "items": [
+          {
+            "title": "Reports for Every Team",
+            "text": "Front office, reservation, finance, POS and inventory reports.",
+            "badge": ""
+          },
+          {
+            "title": "Users & Roles",
+            "text": "Permissions by screen and action, so each person sees only what their job needs.",
+            "badge": ""
+          },
+          {
+            "title": "Manager Approval",
+            "text": "Discounts, room charges and voids above set limits need a manager's approval.",
+            "badge": ""
+          },
+          {
+            "title": "Audit Trail",
+            "text": "Every action recorded with the user, date and time.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "StatusCards",
+      "props": {
+        "id": "StatusCards-pms-11",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Administration",
+        "heading": "Admin and super admin",
+        "lead": "",
+        "dashed": true,
+        "items": [
+          {
+            "icon": "gear",
+            "tone": "navy",
+            "title": "PMS admin panel",
+            "text": "Property settings, users, roles and approvals for each property. The full feature list will be published soon.",
+            "tag": "Details coming soon",
+            "status": "soon"
+          },
+          {
+            "icon": "towers",
+            "tone": "navy",
+            "title": "Super admin",
+            "text": "Control for groups and multiple properties from one place. The full feature list will be published soon.",
+            "tag": "Details coming soon",
+            "status": "soon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-pms-12",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

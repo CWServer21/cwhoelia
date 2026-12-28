@@ -1,0 +1,105 @@
+{
+  "root": {
+    "props": {
+      "title": "FAQ – CWHotelia",
+      "description": "Answers about setup, data migration, POS, payments, channels, security and support.",
+      "shareTitle": "Frequently asked questions",
+      "shareDescription": "",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-faq-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "FAQ",
+            "href": ""
+          }
+        ],
+        "eyebrow": "",
+        "heading": "Frequently asked questions",
+        "lead": "Answers about setup, data migration, POS, payments, channels, security and support.",
+        "buttons": []
+      }
+    },
+    {
+      "type": "Faq",
+      "props": {
+        "id": "Faq-faq-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "tightTop",
+        "eyebrow": "",
+        "heading": "",
+        "lead": "",
+        "items": [
+          {
+            "question": "Do I need to install any software?",
+            "answer": "No. CWHotelia is cloud-based and runs in any modern web browser, with no installation."
+          },
+          {
+            "question": "Can I start with one product?",
+            "answer": "Yes. Start with the PMS, the hotel website or the booking engine, and add more products as you grow."
+          },
+          {
+            "question": "How long does implementation take?",
+            "answer": "It depends on the size of your property. Our team configures the system and trains your staff before go-live."
+          },
+          {
+            "question": "Can you move our existing data?",
+            "answer": "Yes. We import guests, items and opening balances during setup."
+          },
+          {
+            "question": "Does it work for restaurants and cafés?",
+            "answer": "Yes. The built-in POS runs restaurants, cafés, bars, spa and room service, with charge to the guest's room."
+          },
+          {
+            "question": "Which payment methods are supported?",
+            "answer": "Cash, bank, mobile wallet and company credit, configured for your property."
+          },
+          {
+            "question": "Which currencies and languages are supported?",
+            "answer": "The PMS works in Taka (BDT). The booking engine and hotel website support multiple currencies, and the booking engine supports multiple languages."
+          },
+          {
+            "question": "Can I control what each staff member can do?",
+            "answer": "Yes. Permissions are set by screen and action, with manager approval for sensitive actions."
+          },
+          {
+            "question": "Which booking channels connect?",
+            "answer": "Our Booking Engine is connected today, and more channels are coming soon."
+          },
+          {
+            "question": "Is my data secure?",
+            "answer": "Yes. Access is role-based, sensitive actions need approval, and every action is recorded in the audit trail."
+          },
+          {
+            "question": "What support do you provide?",
+            "answer": "Setup, staff training, go-live support and ongoing help by phone, email and WhatsApp."
+          }
+        ],
+        "firstOpen": true,
+        "structuredData": true
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-faq-3",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

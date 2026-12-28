@@ -1,0 +1,722 @@
+{
+  "root": {
+    "props": {
+      "title": "Pricing & Demo – CWHotelia",
+      "description": "CWHotelia plans for hotel websites, PMS, the full hotel suite and hotel groups. Compare plans and book a live demo.",
+      "shareTitle": "Plans that fit your property",
+      "shareDescription": "Pricing depends on your number of rooms, outlets and the products you choose.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "PageHero",
+      "props": {
+        "id": "PageHero-demo-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Pricing & Demo",
+            "href": ""
+          }
+        ],
+        "eyebrow": "Pricing",
+        "heading": "Plans that fit your property",
+        "lead": "Pricing depends on your number of rooms, outlets and the products you choose. Pick a starting point below, and we will prepare a tailored proposal and a live demo.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "#demo-form",
+            "variant": "primary"
+          },
+          {
+            "label": "Compare plans",
+            "href": "#compare",
+            "variant": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "PricingPlans",
+      "props": {
+        "id": "PricingPlans-demo-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "tightTop",
+        "plans": [
+          {
+            "icon": "browser",
+            "tone": "orange",
+            "name": "Hotel Website",
+            "audience": "For small hotels, guest houses and cottages",
+            "priceLabel": "Starting from",
+            "price": "৳ [price]",
+            "period": "/ month",
+            "text": "A booking-ready website that takes direct bookings from day one.",
+            "ctaLabel": "Get Started",
+            "ctaHref": "#demo-form",
+            "badge": "",
+            "points": [
+              {
+                "text": "CMS-based hotel website"
+              },
+              {
+                "text": "Booking Engine with hotel admin"
+              },
+              {
+                "text": "Rooms, offers, gallery and contact pages"
+              },
+              {
+                "text": "Call, WhatsApp and Book bar on mobile"
+              },
+              {
+                "text": "Hosting, SSL and updates"
+              }
+            ]
+          },
+          {
+            "icon": "building",
+            "tone": "navy",
+            "name": "PMS Essentials",
+            "audience": "For hotels that want to run the front desk properly",
+            "priceLabel": "Starting from",
+            "price": "৳ [price]",
+            "period": "/ month",
+            "text": "Everything to run rooms, billing and housekeeping from one system.",
+            "ctaLabel": "Book a Demo",
+            "ctaHref": "#demo-form",
+            "badge": "",
+            "points": [
+              {
+                "text": "Front office, Stay View and reservations"
+              },
+              {
+                "text": "Billing, folios and payments"
+              },
+              {
+                "text": "Housekeeping board and tasks"
+              },
+              {
+                "text": "Guided night audit"
+              },
+              {
+                "text": "Front office and finance reports"
+              }
+            ]
+          },
+          {
+            "icon": "layers",
+            "tone": "orange",
+            "name": "Hotel Suite",
+            "audience": "For hotels and resorts with restaurants and outlets",
+            "priceLabel": "Starting from",
+            "price": "৳ [price]",
+            "period": "/ month",
+            "text": "The complete platform to sell, run and grow your property.",
+            "ctaLabel": "Book a Demo",
+            "ctaHref": "#demo-form",
+            "badge": "Most popular",
+            "points": [
+              {
+                "text": "Everything in PMS Essentials"
+              },
+              {
+                "text": "Restaurant POS for every outlet"
+              },
+              {
+                "text": "Inventory and main store"
+              },
+              {
+                "text": "Integrated Channel Manager"
+              },
+              {
+                "text": "Hotel website and Booking Engine"
+              },
+              {
+                "text": "Automation: room assign, check-in, check-out"
+              }
+            ]
+          },
+          {
+            "icon": "towers",
+            "tone": "green",
+            "name": "Enterprise",
+            "audience": "For hotel groups and large properties",
+            "priceLabel": "Starting from",
+            "price": "৳ [price]",
+            "period": "/ month",
+            "text": "Many properties under one login, with your own setup and priority support.",
+            "ctaLabel": "Talk to Sales",
+            "ctaHref": "#demo-form",
+            "badge": "",
+            "points": [
+              {
+                "text": "Everything in Hotel Suite"
+              },
+              {
+                "text": "HR & Payroll"
+              },
+              {
+                "text": "Hotel mobile app"
+              },
+              {
+                "text": "Multiple properties, group reports"
+              },
+              {
+                "text": "Priority support and on-site training"
+              }
+            ]
+          }
+        ],
+        "customTag": "For travel businesses",
+        "customTitle": "Hotel Booking Marketplace",
+        "customText": "Your own multi-property booking platform with guest website, Android and iOS apps, partner panel, commission management and super admin. Priced by project.",
+        "customPriceLabel": "Pricing",
+        "customPrice": "Custom quote",
+        "customCta": "Request a Quote",
+        "customHref": "#demo-form",
+        "note": "Prices in BDT. [Confirm with management: VAT, setup fee and billing period.]"
+      }
+    },
+    {
+      "type": "CompareTable",
+      "props": {
+        "id": "CompareTable-demo-3",
+        "anchor": "compare",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Compare plans",
+        "heading": "What each plan includes",
+        "lead": "",
+        "plans": [
+          {
+            "name": "Hotel Website",
+            "highlight": false
+          },
+          {
+            "name": "PMS Essentials",
+            "highlight": false
+          },
+          {
+            "name": "Hotel Suite",
+            "highlight": true
+          },
+          {
+            "name": "Enterprise",
+            "highlight": false
+          }
+        ],
+        "rows": [
+          {
+            "kind": "group",
+            "label": "Website & booking",
+            "values": []
+          },
+          {
+            "kind": "row",
+            "label": "Hotel website (CMS)",
+            "values": [
+              {
+                "value": "yes"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Booking Engine with hotel admin",
+            "values": [
+              {
+                "value": "yes"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Mobile app (Android & iOS)",
+            "values": [
+              {
+                "value": "addon"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "group",
+            "label": "Front office",
+            "values": []
+          },
+          {
+            "kind": "row",
+            "label": "Front desk: Stay View, reservations",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Billing, folios and payments",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Housekeeping and night audit",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Asset Management",
+            "values": [
+              {
+                "value": "soon"
+              },
+              {
+                "value": "soon"
+              },
+              {
+                "value": "soon"
+              },
+              {
+                "value": "soon"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Automation (assign, check-in, check-out)",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "no"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "group",
+            "label": "Outlets & stock",
+            "values": []
+          },
+          {
+            "kind": "row",
+            "label": "Restaurant POS",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Kitchen display (KDS)",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "no"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Inventory and main store",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "no"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "group",
+            "label": "Connect & people",
+            "values": []
+          },
+          {
+            "kind": "row",
+            "label": "Channel Manager",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "HR & Payroll",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "addon"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Multiple properties under one login",
+            "values": [
+              {
+                "value": "no"
+              },
+              {
+                "value": "no"
+              },
+              {
+                "value": "no"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "group",
+            "label": "Service",
+            "values": []
+          },
+          {
+            "kind": "row",
+            "label": "Setup and data import",
+            "values": [
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              },
+              {
+                "value": "yes"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Staff training",
+            "values": [
+              {
+                "value": "Online"
+              },
+              {
+                "value": "Online"
+              },
+              {
+                "value": "On site or online"
+              },
+              {
+                "value": "On site"
+              }
+            ]
+          },
+          {
+            "kind": "row",
+            "label": "Support",
+            "values": [
+              {
+                "value": "Phone, email, WhatsApp"
+              },
+              {
+                "value": "Phone, email, WhatsApp"
+              },
+              {
+                "value": "Phone, email, WhatsApp"
+              },
+              {
+                "value": "Priority"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "AddonCards",
+      "props": {
+        "id": "AddonCards-demo-4",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Add-ons",
+        "heading": "Add what you need, when you need it",
+        "lead": "",
+        "items": [
+          {
+            "icon": "pos",
+            "title": "POS outlet",
+            "text": "Add another restaurant, café, bar or spa outlet with its own terminals.",
+            "price": "৳ [price] / month"
+          },
+          {
+            "icon": "receipt",
+            "title": "Kitchen display",
+            "text": "Track every dish on a kitchen screen instead of paper tickets.",
+            "price": "৳ [price] / month"
+          },
+          {
+            "icon": "sync",
+            "title": "Channel Manager",
+            "text": "Keep rates and availability in sync across every channel.",
+            "price": "৳ [price] / month"
+          },
+          {
+            "icon": "people",
+            "title": "HR & Payroll",
+            "text": "Staff, attendance, leave and monthly payroll.",
+            "price": "৳ [price] / month"
+          },
+          {
+            "icon": "phone",
+            "title": "Mobile app",
+            "text": "Your own hotel app for Android and iOS, under your brand.",
+            "price": "৳ [price] / month"
+          },
+          {
+            "icon": "front-desk",
+            "title": "On-site training",
+            "text": "Our team trains your staff at your property.",
+            "price": "৳ [price] / month"
+          }
+        ]
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-demo-5",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Your price",
+        "heading": "What your price depends on",
+        "lead": "",
+        "columns": "four",
+        "items": [
+          {
+            "icon": "apartment",
+            "tone": "navy",
+            "title": "Number of rooms",
+            "text": "Pricing grows with the size of your property."
+          },
+          {
+            "icon": "pos",
+            "tone": "navy",
+            "title": "Number of outlets",
+            "text": "Restaurants, cafés, bars and spa each count as an outlet."
+          },
+          {
+            "icon": "layers",
+            "tone": "navy",
+            "title": "Products you choose",
+            "text": "Pay only for the products and add-ons you use."
+          },
+          {
+            "icon": "towers",
+            "tone": "navy",
+            "title": "Number of properties",
+            "text": "Group pricing for two or more properties."
+          }
+        ]
+      }
+    },
+    {
+      "type": "DemoForm",
+      "props": {
+        "id": "DemoForm-demo-6",
+        "anchor": "demo-form",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Book a demo",
+        "heading": "Get your tailored proposal",
+        "lead": "Tell us about your property. We’ll show you the platform with your own rooms and rates, then send pricing for exactly what you need.",
+        "steps": [
+          {
+            "title": "We call you",
+            "text": "A short call to understand your rooms, outlets and goals."
+          },
+          {
+            "title": "Live demo",
+            "text": "We show the platform set up with your own room types, rates and outlets."
+          },
+          {
+            "title": "Tailored proposal",
+            "text": "Pricing for the products and features you need, nothing more."
+          }
+        ],
+        "products": [
+          {
+            "text": "PMS"
+          },
+          {
+            "text": "Hotel Website"
+          },
+          {
+            "text": "Booking Engine"
+          },
+          {
+            "text": "Channel Manager"
+          },
+          {
+            "text": "HR & Payroll"
+          }
+        ],
+        "submitLabel": "Request a Demo",
+        "successTitle": "Thank you",
+        "successText": "Our team will contact you within [one business day]."
+      }
+    },
+    {
+      "type": "Faq",
+      "props": {
+        "id": "Faq-demo-7",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Pricing questions",
+        "heading": "Before you ask",
+        "lead": "",
+        "items": [
+          {
+            "question": "Is there a setup fee?",
+            "answer": "[Confirm with management: setup fee or free setup.]"
+          },
+          {
+            "question": "Can I pay yearly?",
+            "answer": "[Confirm with management: yearly billing and any discount.]"
+          },
+          {
+            "question": "Can I change my plan later?",
+            "answer": "Yes. You can add products and outlets, or move to a bigger plan, as your property grows."
+          },
+          {
+            "question": "Do prices include VAT?",
+            "answer": "[Confirm with management: VAT inclusive or exclusive.]"
+          },
+          {
+            "question": "Which payment methods do you accept?",
+            "answer": "[Confirm with management: bank transfer, mobile banking, card.]"
+          }
+        ],
+        "firstOpen": false,
+        "structuredData": false
+      }
+    }
+  ],
+  "zones": {}
+}

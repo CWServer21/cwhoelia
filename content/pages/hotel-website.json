@@ -1,0 +1,236 @@
+{
+  "root": {
+    "props": {
+      "title": "Hotel Website with Direct Booking – CWHotelia",
+      "description": "A fast, mobile-friendly hotel website powered by your PMS, with built-in booking, offers and WhatsApp contact.",
+      "shareTitle": "A website that sells your rooms, powered by your PMS",
+      "shareDescription": "Your rooms, rates, photos and policies flow straight from CWHotelia PMS to a fast, mobile-friendly website, so guests see accurate information and book with you directly.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-hotel-website-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "Hotel Website",
+            "href": ""
+          }
+        ],
+        "eyebrow": "Grow",
+        "heading": "A website that sells your rooms, powered by your PMS",
+        "lead": "Your rooms, rates, photos and policies flow straight from CWHotelia PMS to a fast, mobile-friendly website, so guests see accurate information and book with you directly.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "View a Sample Website",
+            "href": "#",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "hotelSiteWithPhone",
+        "image": null
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-hotel-website-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Why it matters",
+        "heading": "Your own channel, always accurate",
+        "lead": "",
+        "columns": "four",
+        "items": [
+          {
+            "icon": "refresh",
+            "tone": "orange",
+            "title": "Always accurate",
+            "text": "Update a rate, room or photo once in the PMS and the website shows it immediately."
+          },
+          {
+            "icon": "coin",
+            "tone": "navy",
+            "title": "More direct bookings",
+            "text": "Guests book on your own site, so you keep the margin and the guest relationship."
+          },
+          {
+            "icon": "heart",
+            "tone": "green",
+            "title": "Your brand everywhere",
+            "text": "Your logo, colours, rooms and story on every screen size."
+          },
+          {
+            "icon": "layers",
+            "tone": "orange",
+            "title": "Nothing extra to manage",
+            "text": "No second system or login; the website runs from your PMS."
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureList",
+      "props": {
+        "id": "FeatureList-hotel-website-3",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Features",
+        "heading": "Everything a guest looks for",
+        "lead": "",
+        "items": [
+          {
+            "title": "Complete Page Set",
+            "text": "Home with image slider, rooms and suites, restaurant and café, meetings and events, special offers, gallery, things to do, blog, about, FAQ and contact.",
+            "badge": ""
+          },
+          {
+            "title": "Built-in Booking",
+            "text": "Availability search by dates, room type, guests and rooms, with a Book Now button on every page.",
+            "badge": ""
+          },
+          {
+            "title": "Room Pages",
+            "text": "Beds, occupancy, amenities, nightly rates and offer badges, with taxes and service charges shown clearly.",
+            "badge": ""
+          },
+          {
+            "title": "Offers & Promotions",
+            "text": "Discount promotions presented on a dedicated offers page.",
+            "badge": ""
+          },
+          {
+            "title": "Dining, Events & Tours",
+            "text": "Restaurant and café hours, event venues with capacity, and guided tour requests.",
+            "badge": ""
+          },
+          {
+            "title": "Instant Guest Contact",
+            "text": "Click-to-call, WhatsApp, Facebook and Messenger, with a sticky Call / WhatsApp / Book bar on mobile.",
+            "badge": ""
+          },
+          {
+            "title": "Currency Display",
+            "text": "Prices shown in BDT or USD.",
+            "badge": ""
+          },
+          {
+            "title": "Legal Pages",
+            "text": "Privacy policy and terms and conditions included.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-hotel-website-4",
+        "anchor": "cms",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "CMS-based",
+        "heading": "Update your website yourself",
+        "lead": "Change pages, photos, offers and blog posts from an easy admin panel, with no coding and no waiting for a developer.",
+        "art": "websiteAdmin",
+        "items": [
+          {
+            "title": "Pages & Content",
+            "text": "Edit text and images on every page, from the home page to the FAQ.",
+            "badge": ""
+          },
+          {
+            "title": "Image Slider & Gallery",
+            "text": "Upload and arrange hero slides and gallery photos.",
+            "badge": ""
+          },
+          {
+            "title": "Offers & Blog",
+            "text": "Publish special offers and blog posts whenever you need.",
+            "badge": ""
+          },
+          {
+            "title": "Rooms from the PMS",
+            "text": "Room types, rates and photos come straight from the PMS, so they are never out of date.",
+            "badge": ""
+          },
+          {
+            "title": "Full CMS feature list",
+            "text": "Detailed admin features will be published soon.",
+            "badge": "Coming soon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-hotel-website-5",
+        "anchor": "booking-management",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Integrated booking management",
+        "heading": "Every website booking, handled in one place",
+        "lead": "Bookings made on your website go straight into the Booking Engine and the PMS, ready for the front desk.",
+        "art": "booking",
+        "items": [
+          {
+            "title": "Live Availability",
+            "text": "Guests only see rooms that are really available.",
+            "badge": ""
+          },
+          {
+            "title": "Instant Confirmation",
+            "text": "The guest and the hotel get the booking by email within seconds.",
+            "badge": ""
+          },
+          {
+            "title": "Manage Bookings",
+            "text": "View, change dates, cancel or mark no-shows from the admin panel.",
+            "badge": ""
+          },
+          {
+            "title": "Lands in the PMS",
+            "text": "Each booking becomes a reservation, ready for check-in.",
+            "badge": ""
+          },
+          {
+            "title": "Guest Self-Service",
+            "text": "Guests view, download or cancel their booking under your policy.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-hotel-website-6",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

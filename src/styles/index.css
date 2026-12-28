@@ -1,0 +1,7 @@
+/*
+ * Everything lives in one low-priority layer, so inside the CMS the editor's
+ * own (unlayered) styles always win over the website design.
+ */
+@import './site.css' layer(site);
+@import './additions.css' layer(site);
+@import './motion.css' layer(site);

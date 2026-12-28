@@ -1,0 +1,333 @@
+{
+  "root": {
+    "props": {
+      "title": "Hotel Booking Marketplace – CWHotelia",
+      "description": "Launch a multi-property hotel booking marketplace with partner panel, commission management, super admin and your own apps.",
+      "shareTitle": "Your own hotel booking marketplace, under your brand",
+      "shareDescription": "A white-label booking marketplace: guests search and book hotels, resorts and tours from many partner properties on your website and apps, partners manage their own listings, and you run the platform.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-marketplace-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "Hotel Booking Marketplace",
+            "href": ""
+          }
+        ],
+        "eyebrow": "New · Marketplace",
+        "heading": "Your own hotel booking marketplace, under your brand",
+        "lead": "A white-label booking marketplace: guests search and book hotels, resorts and tours from many partner properties on your website and apps, partners manage their own listings, and you run the platform.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "See How It Works",
+            "href": "#parts",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "marketplaceWithPhone",
+        "image": null
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-marketplace-2",
+        "anchor": "parts",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Four parts, one platform",
+        "heading": "Everything to run an online travel business",
+        "lead": "",
+        "columns": "four",
+        "items": [
+          {
+            "icon": "globe",
+            "tone": "orange",
+            "title": "Guest Website",
+            "text": "Guests search, compare and book hotels and tours across every partner property."
+          },
+          {
+            "icon": "phone",
+            "tone": "navy",
+            "title": "Mobile Apps",
+            "text": "Android and iOS apps published under your name and logo."
+          },
+          {
+            "icon": "building",
+            "tone": "green",
+            "title": "Partner Panel",
+            "text": "Partner hotels join, list their property and manage rates, bookings and payouts."
+          },
+          {
+            "icon": "shield",
+            "tone": "orange",
+            "title": "Super Admin",
+            "text": "Run the marketplace: approve partners, set commissions, promotions and settings."
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-marketplace-3",
+        "anchor": "guests",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "For guests",
+        "heading": "Every property, one search",
+        "lead": "A guest website and apps that bring many partner properties together in one place.",
+        "art": "booking",
+        "items": [
+          {
+            "title": "Unified Search",
+            "text": "Hotels and tours in one search box, with links to bus booking. Flight search",
+            "badge": "Coming soon"
+          },
+          {
+            "title": "Smart Defaults",
+            "text": "Dates and guests pre-filled; recent searches synced across web and apps.",
+            "badge": ""
+          },
+          {
+            "title": "Multi-language & Multi-currency",
+            "text": "Language and currency apply across search, listings and checkout.",
+            "badge": ""
+          },
+          {
+            "title": "Filters, Sorting & Map",
+            "text": "Filter by price, stars, property type, amenities and services; sort by price or recommended; prices on a map.",
+            "badge": ""
+          },
+          {
+            "title": "Deals That Stand Out",
+            "text": "Hot deals, discount badges and late escape offers.",
+            "badge": ""
+          },
+          {
+            "title": "Transparent Terms",
+            "text": "Free or partial cancellation, pay online or at the hotel, and taxes shown before booking.",
+            "badge": ""
+          },
+          {
+            "title": "Rich Property Pages",
+            "text": "Photos and video, amenities, location, nearby places, policies and category-based reviews.",
+            "badge": ""
+          },
+          {
+            "title": "Flexible Room Selection",
+            "text": "Rate plans, meal plans and cancellation terms per room, with multi-room booking and a live total.",
+            "badge": ""
+          },
+          {
+            "title": "Two-Step Checkout",
+            "text": "Book for yourself or someone else, add requests and arrival time, apply a coupon, and see the full price breakdown.",
+            "badge": ""
+          },
+          {
+            "title": "Instant Confirmation",
+            "text": "Booking number, PDF and email to the guest and the hotel within seconds.",
+            "badge": ""
+          },
+          {
+            "title": "Self-Service Management",
+            "text": "Guests view, share, download invoices or cancel under the property's policy.",
+            "badge": ""
+          },
+          {
+            "title": "Guest Accounts",
+            "text": "Sign up or check out as a guest, with booking history and a wishlist.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-marketplace-4",
+        "anchor": "hotels",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Add properties (Partner Panel)",
+        "heading": "Properties join and run their own listings",
+        "lead": "Hotels and resorts sign up, add their property and manage rates, rooms, bookings and payouts themselves.",
+        "art": "partnerDashboard",
+        "items": [
+          {
+            "title": "Guided Sign-Up",
+            "text": "OTP verification and step-by-step property onboarding.",
+            "badge": ""
+          },
+          {
+            "title": "Multi-Property Dashboard",
+            "text": "Several properties under one login, with a group overview.",
+            "badge": ""
+          },
+          {
+            "title": "Rates & Availability",
+            "text": "Calendar with bulk edit, rate plans, guest-based pricing and open or close rooms.",
+            "badge": ""
+          },
+          {
+            "title": "Listing Content",
+            "text": "Photos, policies, facilities and a page score that improves visibility.",
+            "badge": ""
+          },
+          {
+            "title": "Booking Management",
+            "text": "Change dates, cancel or mark no-shows, with automatic guest emails.",
+            "badge": ""
+          },
+          {
+            "title": "Guest Reviews",
+            "text": "Review scores by category, with filters.",
+            "badge": ""
+          },
+          {
+            "title": "Finance & Payouts",
+            "text": "Commission on each booking, invoices, statements and payouts by bank or mobile banking.",
+            "badge": ""
+          },
+          {
+            "title": "Performance Analytics",
+            "text": "Booking and revenue trends over time.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-marketplace-5",
+        "anchor": "owner",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "For the platform owner (Super Admin)",
+        "heading": "Run the whole marketplace",
+        "lead": "Approve partners, set commissions, run promotions and see every booking.",
+        "art": "approvals",
+        "items": [
+          {
+            "title": "Platform Overview",
+            "text": "Bookings, properties awaiting approval, partners and customers.",
+            "badge": ""
+          },
+          {
+            "title": "Approvals",
+            "text": "New partner properties and tours reviewed and approved in one place.",
+            "badge": ""
+          },
+          {
+            "title": "Content & Promotions",
+            "text": "Home page, banners, hot deals and special offers.",
+            "badge": ""
+          },
+          {
+            "title": "Users & Settings",
+            "text": "Roles, commission rules, languages, currencies and reports.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-marketplace-6",
+        "anchor": "commission",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Commission management",
+        "heading": "Earn on every booking",
+        "lead": "Set commission rules and keep finance clear for you and your partners.",
+        "art": "commission",
+        "items": [
+          {
+            "title": "Commission Rules",
+            "text": "Commission by property, property type or partner.",
+            "badge": ""
+          },
+          {
+            "title": "Commission on Every Booking",
+            "text": "Calculated automatically on each confirmed booking.",
+            "badge": ""
+          },
+          {
+            "title": "Invoices & Statements",
+            "text": "Invoices and statements for every partner.",
+            "badge": ""
+          },
+          {
+            "title": "Partner Payouts",
+            "text": "Payouts by bank or mobile banking, with full history.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "StatusCards",
+      "props": {
+        "id": "StatusCards-marketplace-7",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "",
+        "heading": "",
+        "lead": "",
+        "dashed": true,
+        "items": [
+          {
+            "icon": "shield",
+            "tone": "navy",
+            "title": "Full super admin feature list",
+            "text": "Every super admin tool for running the marketplace will be published soon.",
+            "tag": "Details coming soon",
+            "status": "soon"
+          },
+          {
+            "icon": "building",
+            "tone": "navy",
+            "title": "Property management details",
+            "text": "The complete list of property listing and management features will be published soon.",
+            "tag": "Details coming soon",
+            "status": "soon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-marketplace-8",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

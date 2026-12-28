@@ -1,0 +1,242 @@
+{
+  "root": {
+    "props": {
+      "title": "Hotel Booking Engine – CWHotelia",
+      "description": "A commission-free booking engine integrated with your hotel website and app, with a complete hotel admin panel.",
+      "shareTitle": "Commission-free bookings, built into your hotel website",
+      "shareDescription": "The CWHotelia Booking Engine sits inside your own hotel website and mobile app.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-booking-engine-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "Booking Engine",
+            "href": ""
+          }
+        ],
+        "eyebrow": "Integrated with hotel website",
+        "heading": "Commission-free bookings, built into your hotel website",
+        "lead": "The CWHotelia Booking Engine sits inside your own hotel website and mobile app. Guests choose a room, pay and get instant confirmation, and your team manages everything from the hotel admin panel.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "See Admin Features",
+            "href": "#admin",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "hotelSiteWithBooking",
+        "image": null
+      }
+    },
+    {
+      "type": "Steps",
+      "props": {
+        "id": "Steps-booking-engine-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "How it works",
+        "heading": "From search to confirmed booking in three steps",
+        "lead": "",
+        "items": [
+          {
+            "title": "Guest searches",
+            "text": "Dates and guests on your website or app, with live availability."
+          },
+          {
+            "title": "Chooses and pays",
+            "text": "Room, rate plan and meal plan, with coupons and full or partial payment."
+          },
+          {
+            "title": "Instant confirmation",
+            "text": "Booking number and email to guest and hotel. The booking lands in the PMS."
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-booking-engine-3",
+        "anchor": "guests",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "For guests",
+        "heading": "A booking flow that converts",
+        "lead": "A fast, clear booking experience on every screen size.",
+        "art": "booking",
+        "items": [
+          {
+            "title": "Room Selection",
+            "text": "Rate plans, meal plans and cancellation terms for each room, with multi-room booking and a live total.",
+            "badge": ""
+          },
+          {
+            "title": "Two-Step Checkout",
+            "text": "Book for yourself or someone else, add requests and arrival time, and see the full price breakdown.",
+            "badge": ""
+          },
+          {
+            "title": "Coupons & Offers",
+            "text": "Promo codes, discount badges and special offers.",
+            "badge": ""
+          },
+          {
+            "title": "Flexible Payment",
+            "text": "Pay in full or in part online, or pay at the hotel.",
+            "badge": ""
+          },
+          {
+            "title": "Transparent Terms",
+            "text": "Free or partial cancellation and taxes shown before booking.",
+            "badge": ""
+          },
+          {
+            "title": "Instant Confirmation",
+            "text": "Booking number, PDF and email within seconds.",
+            "badge": ""
+          },
+          {
+            "title": "Self-Service",
+            "text": "Guests view, share, download invoices or cancel under your policy.",
+            "badge": ""
+          },
+          {
+            "title": "Language & Currency",
+            "text": "Multi-language and multi-currency display.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureSplit",
+      "props": {
+        "id": "FeatureSplit-booking-engine-4",
+        "anchor": "admin",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Hotel admin panel",
+        "heading": "Everything your team needs to sell rooms",
+        "lead": "All the hotel admin features, in one panel.",
+        "art": "partnerDashboard",
+        "items": [
+          {
+            "title": "Dashboard",
+            "text": "Bookings, revenue and occupancy trends at a glance.",
+            "badge": ""
+          },
+          {
+            "title": "Rates & Availability",
+            "text": "Calendar, list and yearly views with bulk edit; open or close rooms by date.",
+            "badge": ""
+          },
+          {
+            "title": "Rate Plans & Pricing",
+            "text": "Rate plans, meal plans and guest-based pricing.",
+            "badge": ""
+          },
+          {
+            "title": "Promotions",
+            "text": "Coupons, discounts, hot deals and late-escape offers.",
+            "badge": ""
+          },
+          {
+            "title": "Booking Management",
+            "text": "Change dates, cancel or mark no-shows, with automatic guest emails.",
+            "badge": ""
+          },
+          {
+            "title": "Property Content",
+            "text": "Photos, facilities, policies and a page score that shows what to improve.",
+            "badge": ""
+          },
+          {
+            "title": "Guest Reviews",
+            "text": "Review scores by category, with filters.",
+            "badge": ""
+          },
+          {
+            "title": "Finance",
+            "text": "Invoices, statements and payment records.",
+            "badge": ""
+          },
+          {
+            "title": "Multi-Property",
+            "text": "Several properties under one login, with a group overview.",
+            "badge": ""
+          },
+          {
+            "title": "Reports & Analytics",
+            "text": "Booking and revenue reports over time.",
+            "badge": ""
+          },
+          {
+            "title": "More admin features",
+            "text": "The full admin feature list will be published soon.",
+            "badge": "Coming soon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "RelatedLinks",
+      "props": {
+        "id": "RelatedLinks-booking-engine-5",
+        "anchor": "",
+        "background": "white",
+        "spacing": "default",
+        "label": "Works with",
+        "links": [
+          {
+            "label": "Hotel Website",
+            "href": "/hotel-website"
+          },
+          {
+            "label": "Mobile App",
+            "href": "/mobile-app"
+          },
+          {
+            "label": "PMS",
+            "href": "/pms"
+          },
+          {
+            "label": "Channel Manager",
+            "href": "/channel-manager"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-booking-engine-6",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

@@ -1,0 +1,169 @@
+{
+  "root": {
+    "props": {
+      "title": "Hotel HR & Payroll Software – CWHotelia",
+      "description": "Staff records, shifts, attendance, leave and monthly payroll for hotel teams, in the same platform as your PMS.",
+      "shareTitle": "Simple HR and payroll for hotel teams",
+      "shareDescription": "Manage staff records, shifts, attendance, leave and monthly salaries in the same platform that runs your hotel, with no separate software to learn.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-hr-payroll-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "PMS",
+            "href": "/pms"
+          },
+          {
+            "label": "HR & Payroll",
+            "href": ""
+          }
+        ],
+        "eyebrow": "PMS module · HR & Payroll",
+        "heading": "Simple HR and payroll for hotel teams",
+        "lead": "Manage staff records, shifts, attendance, leave and monthly salaries in the same platform that runs your hotel, with no separate software to learn.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "See Features",
+            "href": "#features",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "payroll",
+        "image": null
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-hr-payroll-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Benefits",
+        "heading": "Less paperwork, on-time pay",
+        "lead": "",
+        "columns": "three",
+        "items": [
+          {
+            "icon": "people",
+            "tone": "orange",
+            "title": "One place for your people",
+            "text": "Every employee's details, documents and history in one record."
+          },
+          {
+            "icon": "clock",
+            "tone": "navy",
+            "title": "Payroll in minutes",
+            "text": "Salaries calculated from attendance and leave, ready to review and pay."
+          },
+          {
+            "icon": "lock",
+            "tone": "green",
+            "title": "Private by design",
+            "text": "Salary data visible only to HR and management roles."
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureList",
+      "props": {
+        "id": "FeatureList-hr-payroll-3",
+        "anchor": "features",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Features",
+        "heading": "From joining day to payday",
+        "lead": "",
+        "items": [
+          {
+            "title": "Employee Records",
+            "text": "Personal details, department, designation, joining date, documents and payment details.",
+            "badge": ""
+          },
+          {
+            "title": "Departments & Designations",
+            "text": "Front Office, Housekeeping, Food & Beverage, Kitchen, Accounts, Maintenance and more.",
+            "badge": ""
+          },
+          {
+            "title": "Shifts & Duty Roster",
+            "text": "Morning, evening and night shifts, with a weekly roster per department.",
+            "badge": ""
+          },
+          {
+            "title": "Attendance",
+            "text": "Daily attendance by manual entry or attendance device, with late and absent tracking.",
+            "badge": ""
+          },
+          {
+            "title": "Leave Management",
+            "text": "Leave types, balances, requests and approval by the department head.",
+            "badge": ""
+          },
+          {
+            "title": "Salary Structure",
+            "text": "Basic pay, allowances and deductions by employee or grade.",
+            "badge": ""
+          },
+          {
+            "title": "Overtime & Service Charge",
+            "text": "Overtime hours and service charge share included in monthly pay.",
+            "badge": ""
+          },
+          {
+            "title": "Monthly Payroll",
+            "text": "Payroll generated from attendance and leave, with advance and loan recovery.",
+            "badge": ""
+          },
+          {
+            "title": "Payslips",
+            "text": "A printable payslip for every employee, every month.",
+            "badge": ""
+          },
+          {
+            "title": "Salary Payment",
+            "text": "Payments recorded by cash, bank or mobile wallet.",
+            "badge": ""
+          },
+          {
+            "title": "HR Reports",
+            "text": "Staff list, attendance summary, leave balance, payroll register and salary sheet.",
+            "badge": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-hr-payroll-4",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

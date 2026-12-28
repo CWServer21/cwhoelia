@@ -1,0 +1,554 @@
+{
+  "root": {
+    "props": {
+      "title": "CWHotelia – Complete Hotel Management Platform",
+      "description": "Run, sell and grow your hotel on one platform: PMS, hotel website, booking engine, mobile apps, restaurant POS, channel manager and marketplace.",
+      "shareTitle": "Run, sell and grow your hotel on one platform",
+      "shareDescription": "CWHotelia brings together your PMS, hotel website, booking engine, mobile apps, restaurant POS and channel manager.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "HeroCarousel",
+      "props": {
+        "id": "HeroCarousel-index-1",
+        "eyebrow": "The complete hospitality platform",
+        "heading": "Run, sell and grow your hotel on one platform",
+        "lead": "CWHotelia brings together your PMS, hotel website, booking engine, mobile apps, restaurant POS and channel manager, so every room, rate and booking lives in one place.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "Explore Products",
+            "href": "#products",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [
+          {
+            "text": "Cloud-based, no installation"
+          },
+          {
+            "text": "Role-based security"
+          },
+          {
+            "text": "Implementation and support included"
+          }
+        ],
+        "slides": [
+          {
+            "theme": "orange",
+            "art": "hotelSite",
+            "tag": "Hotel Website",
+            "title": "Sell rooms on your own website",
+            "text": "Direct bookings, commission-free, from your PMS.",
+            "href": "/hotel-website"
+          },
+          {
+            "theme": "navy",
+            "art": "phones",
+            "tag": "Mobile App",
+            "title": "Your hotel in every guest’s pocket",
+            "text": "Hotel and booking apps for Android and iOS.",
+            "href": "/mobile-app"
+          },
+          {
+            "theme": "mint",
+            "art": "marketplace",
+            "tag": "Hotel Booking Marketplace",
+            "title": "Launch your own travel marketplace",
+            "text": "Many properties, one search, your brand.",
+            "href": "/marketplace"
+          },
+          {
+            "theme": "sky",
+            "art": "building",
+            "tag": "PMS",
+            "title": "Every room, live, in one system",
+            "text": "Front desk, housekeeping, POS, HR and more.",
+            "href": "/pms"
+          },
+          {
+            "theme": "warm",
+            "art": "pos",
+            "tag": "PMS · Restaurant POS",
+            "title": "Fast service in every outlet",
+            "text": "Orders, kitchen and payments, charged to the room.",
+            "href": "/restaurant-pos"
+          },
+          {
+            "theme": "lilac",
+            "art": "syncHub",
+            "tag": "PMS · Channel Manager",
+            "title": "One inventory, every channel",
+            "text": "Rates and bookings in sync, no double bookings.",
+            "href": "/channel-manager"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Challenge",
+      "props": {
+        "id": "Challenge-index-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "The challenge",
+        "heading": "Too many systems. Too little time.",
+        "lead": "Rates are updated by hand on every site. Bookings arrive by phone, email and online channels. Billing, stock and reports live in separate spreadsheets. CWHotelia replaces scattered tools with one connected platform.",
+        "items": [
+          {
+            "icon": "refresh",
+            "tone": "orange",
+            "title": "Rates by hand",
+            "text": "Updated on every site, one by one"
+          },
+          {
+            "icon": "phone",
+            "tone": "navy",
+            "title": "Bookings everywhere",
+            "text": "Phone, email and online channels"
+          },
+          {
+            "icon": "table",
+            "tone": "green",
+            "title": "Spreadsheets",
+            "text": "Billing, stock and reports apart"
+          },
+          {
+            "icon": "eye",
+            "tone": "orange",
+            "title": "No live view",
+            "text": "Owners wait for numbers"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ProductShowcase",
+      "props": {
+        "id": "ProductShowcase-index-3",
+        "anchor": "products",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Our products",
+        "heading": "Everything a hotel needs, working as one",
+        "lead": "Use one product or the whole platform. They all share the same data, so nothing is typed twice.",
+        "operateTitle": "Run your property",
+        "operateText": "One PMS, with every module included",
+        "panelTag": "Operate",
+        "panelTitle": "PMS",
+        "panelSubtitle": "Property management system",
+        "panelText": "One cloud system for every department of your property. Front desk, housekeeping, restaurants, people and channels all share the same rooms, guests and bills.",
+        "panelCta": "Explore the PMS",
+        "panelHref": "/pms",
+        "modules": [
+          {
+            "icon": "front-desk",
+            "title": "Front Desk",
+            "text": "Reservations, check-in, billing, night audit",
+            "href": "/pms#front-office",
+            "badge": ""
+          },
+          {
+            "icon": "refresh",
+            "title": "Housekeeping",
+            "text": "Room status, tasks, lost & found",
+            "href": "/pms#housekeeping",
+            "badge": ""
+          },
+          {
+            "icon": "box",
+            "title": "Asset Management",
+            "text": "Furniture, equipment and assets",
+            "href": "/pms#modules",
+            "badge": "Coming soon"
+          },
+          {
+            "icon": "pos",
+            "title": "Restaurant POS",
+            "text": "Orders, kitchen, payments, charge to room",
+            "href": "/restaurant-pos",
+            "badge": ""
+          },
+          {
+            "icon": "people",
+            "title": "HR & Payroll",
+            "text": "Staff, attendance, leave and payroll",
+            "href": "/hr-payroll",
+            "badge": ""
+          },
+          {
+            "icon": "sync",
+            "title": "Integrated Channel Manager",
+            "text": "Rates and bookings in sync on every channel",
+            "href": "/channel-manager",
+            "badge": ""
+          }
+        ],
+        "sellTitle": "Sell your rooms",
+        "sellText": "Direct bookings on web, app and marketplace",
+        "products": [
+          {
+            "icon": "browser",
+            "tone": "orange",
+            "tag": "Grow",
+            "title": "Hotel Website",
+            "badge": "",
+            "subtitle": "CMS-based, with integrated booking",
+            "text": "A booking-ready website you update yourself.",
+            "points": [
+              {
+                "text": "Edit pages, photos and offers"
+              },
+              {
+                "text": "Live availability and Book Now"
+              },
+              {
+                "text": "Bookings managed with the PMS"
+              }
+            ],
+            "href": "/hotel-website"
+          },
+          {
+            "icon": "globe",
+            "tone": "navy",
+            "tag": "Direct",
+            "title": "Booking Engine",
+            "badge": "",
+            "subtitle": "Integrated with hotel website",
+            "text": "Commission-free bookings on your own site.",
+            "points": [
+              {
+                "text": "Rooms, rates and coupons"
+              },
+              {
+                "text": "Instant confirmation"
+              },
+              {
+                "text": "Full hotel admin panel"
+              }
+            ],
+            "href": "/booking-engine"
+          },
+          {
+            "icon": "phone",
+            "tone": "green",
+            "tag": "Apps",
+            "title": "Mobile App",
+            "badge": "",
+            "subtitle": "Hotel and booking apps",
+            "text": "Your website’s features, as an app.",
+            "points": [
+              {
+                "text": "Android and iOS"
+              },
+              {
+                "text": "Published under your brand"
+              },
+              {
+                "text": "Rooms, offers and booking"
+              }
+            ],
+            "href": "/mobile-app"
+          },
+          {
+            "icon": "plane",
+            "tone": "navy",
+            "tag": "Marketplace",
+            "title": "Hotel Booking Marketplace",
+            "badge": "New",
+            "subtitle": "Multi-property travel platform",
+            "text": "Your own platform for many hotels.",
+            "points": [
+              {
+                "text": "Properties join and list"
+              },
+              {
+                "text": "Commission management"
+              },
+              {
+                "text": "Super admin control"
+              }
+            ],
+            "href": "/marketplace"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Ecosystem",
+      "props": {
+        "id": "Ecosystem-index-4",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "How it works",
+        "heading": "From first search to final report, in one flow",
+        "lead": "",
+        "topLabel": "Where guests book",
+        "channels": [
+          {
+            "icon": "browser",
+            "tone": "orange",
+            "title": "Hotel Website",
+            "text": "Your own site",
+            "badge": ""
+          },
+          {
+            "icon": "globe",
+            "tone": "navy",
+            "title": "Booking Engine",
+            "text": "Built into the website",
+            "badge": ""
+          },
+          {
+            "icon": "phone",
+            "tone": "green",
+            "title": "Mobile App",
+            "text": "Android and iOS",
+            "badge": ""
+          },
+          {
+            "icon": "plane",
+            "tone": "navy",
+            "title": "Marketplace",
+            "text": "Many properties",
+            "badge": ""
+          },
+          {
+            "icon": "sync",
+            "tone": "orange",
+            "title": "Online channels",
+            "text": "OTAs",
+            "badge": "Coming soon"
+          }
+        ],
+        "topFlow": "Rooms, rates and bookings stay in sync",
+        "coreTitle": "CWHotelia PMS",
+        "coreText": "One source of truth for rooms, rates, guests and money. Every module included.",
+        "modules": [
+          {
+            "text": "Front Desk"
+          },
+          {
+            "text": "Housekeeping"
+          },
+          {
+            "text": "Asset Mgmt*"
+          },
+          {
+            "text": "Restaurant POS"
+          },
+          {
+            "text": "HR & Payroll"
+          },
+          {
+            "text": "Channel Manager"
+          }
+        ],
+        "bottomFlow": "Every action recorded in the audit trail",
+        "bottomLabel": "Who uses it",
+        "users": [
+          {
+            "title": "Front desk",
+            "text": "Check-in, billing, room moves"
+          },
+          {
+            "title": "Outlets & kitchen",
+            "text": "Orders, kitchen tickets, room charges"
+          },
+          {
+            "title": "Housekeeping & stores",
+            "text": "Room status, tasks, stock"
+          },
+          {
+            "title": "Owners & managers",
+            "text": "Live reports and approvals"
+          }
+        ],
+        "note": "* Coming soon"
+      }
+    },
+    {
+      "type": "IconCards",
+      "props": {
+        "id": "IconCards-index-5",
+        "anchor": "",
+        "background": "white",
+        "spacing": "flushBottom",
+        "eyebrow": "Why CWHotelia",
+        "heading": "Built for the way hotels work",
+        "lead": "",
+        "columns": "three",
+        "items": [
+          {
+            "icon": "layers",
+            "tone": "orange",
+            "title": "One source of truth",
+            "text": "Rooms, rates, guests and bookings are shared across every product, with no double entry."
+          },
+          {
+            "icon": "coin",
+            "tone": "navy",
+            "title": "More direct revenue",
+            "text": "Guests book on your own website and apps, commission-free and under your brand."
+          },
+          {
+            "icon": "front-desk",
+            "tone": "green",
+            "title": "Built for hotel operations",
+            "text": "Designed around the front desk, outlets and back office, following international hotel practice."
+          },
+          {
+            "icon": "shield",
+            "tone": "orange",
+            "title": "Control at every step",
+            "text": "Role-based access, manager approvals and a complete audit trail of every action."
+          },
+          {
+            "icon": "chart",
+            "tone": "navy",
+            "title": "Grow at your own pace",
+            "text": "Start with the essentials and switch on more features as your team is ready."
+          },
+          {
+            "icon": "heart",
+            "tone": "green",
+            "title": "A partner, not just software",
+            "text": "Implementation, training and ongoing support from our own team."
+          }
+        ]
+      }
+    },
+    {
+      "type": "LogoStrip",
+      "props": {
+        "id": "LogoStrip-index-6",
+        "anchor": "",
+        "background": "white",
+        "spacing": "flushTop",
+        "eyebrow": "",
+        "heading": "",
+        "lead": "",
+        "label": "Trusted by hotels and booking platforms",
+        "items": [
+          {
+            "name": "izimoove",
+            "image": null
+          },
+          {
+            "name": "winrooms",
+            "image": null
+          },
+          {
+            "name": "etripi.com",
+            "image": null
+          },
+          {
+            "name": "Shada Pathor",
+            "image": null
+          }
+        ]
+      }
+    },
+    {
+      "type": "SolutionCards",
+      "props": {
+        "id": "SolutionCards-index-7",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Solutions",
+        "heading": "Built for every property",
+        "lead": "",
+        "columns": "three",
+        "items": [
+          {
+            "icon": "city",
+            "tone": "orange",
+            "title": "A faster front desk, fuller rooms",
+            "text": "Quick check-in, live room status and channel sync.",
+            "audience": "City Hotels",
+            "products": [],
+            "linkLabel": "Learn more",
+            "href": "/solutions",
+            "look": "plain"
+          },
+          {
+            "icon": "palm",
+            "tone": "green",
+            "title": "Rooms, dining and leisure, connected",
+            "text": "Restaurants, spa and pool charged to the room.",
+            "audience": "Resorts",
+            "products": [],
+            "linkLabel": "Learn more",
+            "href": "/solutions",
+            "look": "plain"
+          },
+          {
+            "icon": "apartment",
+            "tone": "navy",
+            "title": "Long stays, simply managed",
+            "text": "Nightly charges, multiple folios and company billing.",
+            "audience": "Serviced Apartments",
+            "products": [],
+            "linkLabel": "Learn more",
+            "href": "/solutions",
+            "look": "plain"
+          },
+          {
+            "icon": "towers",
+            "tone": "orange",
+            "title": "Many properties, one view",
+            "text": "One login, with reports per property and group.",
+            "audience": "Hotel Groups",
+            "products": [],
+            "linkLabel": "Learn more",
+            "href": "/solutions",
+            "look": "plain"
+          },
+          {
+            "icon": "plane",
+            "tone": "navy",
+            "title": "Your own travel marketplace",
+            "text": "Many properties, your brand, your apps.",
+            "audience": "Travel Businesses",
+            "products": [],
+            "linkLabel": "Learn more",
+            "href": "/solutions",
+            "look": "plain"
+          },
+          {
+            "icon": "bolt",
+            "tone": "orange",
+            "title": "Tell us about your property",
+            "text": "We’ll recommend the right mix of products.",
+            "audience": "Not sure?",
+            "products": [],
+            "linkLabel": "Book a Demo",
+            "href": "/demo",
+            "look": "highlight"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-index-8",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

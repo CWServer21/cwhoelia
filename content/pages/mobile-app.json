@@ -1,0 +1,182 @@
+{
+  "root": {
+    "props": {
+      "title": "Hotel Mobile App for Android & iOS – CWHotelia",
+      "description": "Hotel and booking apps for Android and iOS under your brand, with rooms, offers and direct booking.",
+      "shareTitle": "Your hotel in every guest’s pocket",
+      "shareDescription": "Everything on your hotel website, as an app for Android and iOS, under your own brand.",
+      "shareImage": null,
+      "noindex": false
+    }
+  },
+  "content": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-mobile-app-1",
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Products",
+            "href": "/pms"
+          },
+          {
+            "label": "Mobile App",
+            "href": ""
+          }
+        ],
+        "eyebrow": "Hotel and booking apps",
+        "heading": "Your hotel in every guest’s pocket",
+        "lead": "Everything on your hotel website, as an app for Android and iOS, published under your own brand. Guests browse rooms, see offers and book in a few taps.",
+        "buttons": [
+          {
+            "label": "Book a Demo",
+            "href": "/demo",
+            "variant": "primary"
+          },
+          {
+            "label": "See App Features",
+            "href": "#features",
+            "variant": "outline"
+          }
+        ],
+        "ticks": [],
+        "art": "phonesPanel",
+        "image": null
+      }
+    },
+    {
+      "type": "ListCards",
+      "props": {
+        "id": "ListCards-mobile-app-2",
+        "anchor": "",
+        "background": "paper",
+        "spacing": "default",
+        "eyebrow": "Two apps",
+        "heading": "Choose the app for your business",
+        "lead": "",
+        "items": [
+          {
+            "icon": "browser",
+            "tone": "orange",
+            "title": "Hotel App",
+            "text": "For a single hotel or resort. Everything on your hotel website, with direct booking through the Booking Engine.",
+            "points": [
+              {
+                "text": "Rooms, offers, dining and events"
+              },
+              {
+                "text": "Direct booking, no commission"
+              },
+              {
+                "text": "Call and WhatsApp in one tap"
+              }
+            ],
+            "dark": false
+          },
+          {
+            "icon": "plane",
+            "tone": "orange",
+            "title": "Booking App",
+            "text": "For a Hotel Booking Marketplace. Guests search and book many properties in one app.",
+            "points": [
+              {
+                "text": "Multi-property search and filters"
+              },
+              {
+                "text": "Booking history and wishlist"
+              },
+              {
+                "text": "Your marketplace brand"
+              }
+            ],
+            "dark": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "FeatureList",
+      "props": {
+        "id": "FeatureList-mobile-app-3",
+        "anchor": "features",
+        "background": "white",
+        "spacing": "default",
+        "eyebrow": "Features",
+        "heading": "Everything on your website, now in an app",
+        "lead": "",
+        "items": [
+          {
+            "title": "Rooms & Suites",
+            "text": "Beds, occupancy, amenities, photos and nightly rates.",
+            "badge": ""
+          },
+          {
+            "title": "Live Booking",
+            "text": "Availability search and booking through the Booking Engine.",
+            "badge": ""
+          },
+          {
+            "title": "Offers & Promotions",
+            "text": "Special offers with discount badges.",
+            "badge": ""
+          },
+          {
+            "title": "Dining, Events & Tours",
+            "text": "Restaurant hours, event venues and tour requests.",
+            "badge": ""
+          },
+          {
+            "title": "Gallery & Things to Do",
+            "text": "Photos of the property and nearby places.",
+            "badge": ""
+          },
+          {
+            "title": "Instant Contact",
+            "text": "Call, WhatsApp, Facebook and Messenger in one tap.",
+            "badge": ""
+          },
+          {
+            "title": "My Bookings",
+            "text": "Guests view, share or cancel their bookings.",
+            "badge": ""
+          },
+          {
+            "title": "Currency Display",
+            "text": "Prices in BDT or USD.",
+            "badge": ""
+          },
+          {
+            "title": "Your Brand",
+            "text": "Published on Google Play and the App Store under your name and logo.",
+            "badge": ""
+          },
+          {
+            "title": "Same Data Everywhere",
+            "text": "Rooms, rates and bookings shared with the website and the PMS.",
+            "badge": ""
+          },
+          {
+            "title": "More app features",
+            "text": "The full app feature list will be published soon.",
+            "badge": "Coming soon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ClosingCta",
+      "props": {
+        "id": "ClosingCta-mobile-app-4",
+        "heading": "See CWHotelia in action",
+        "text": "Book a live demo and see the platform set up with your own room types, rates and outlets.",
+        "ctaLabel": "Book a Demo",
+        "ctaHref": "/demo"
+      }
+    }
+  ],
+  "zones": {}
+}

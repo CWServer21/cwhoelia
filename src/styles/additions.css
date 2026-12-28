@@ -1,0 +1,292 @@
+/* Layout classes that replace inline styles from the old static pages. */
+.contents {
+  display: contents;
+}
+a.sr-only:focus {
+  position: fixed;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  width: auto;
+  height: auto;
+  clip: auto;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+}
+
+/* Drops down below the header and scrolls on its own when it is too long */
+.mobile-nav {
+  position: absolute;
+  inset: 100% 0 auto;
+  max-height: calc(100dvh - 114px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: var(--shadow);
+}
+
+/* Anchored sections stop below the sticky header */
+[id] {
+  scroll-margin-top: 76px;
+}
+
+.section-compact {
+  padding: 56px 0;
+}
+.section-tightTop {
+  padding-top: 56px;
+}
+.section-flushTop {
+  padding-top: 0;
+}
+.section-flushBottom {
+  padding-bottom: 0;
+}
+
+.nav .active {
+  color: var(--orange-text);
+}
+.site-header .brand img {
+  width: auto;
+  height: 30px;
+}
+.crumb a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #c9cde0;
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+.challenge .lead {
+  margin-top: 16px;
+}
+.mission h2 {
+  margin-bottom: 12px;
+}
+.pms-show + .pgroup {
+  margin-top: 56px;
+}
+
+.arch-auto {
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.arch > .note {
+  margin-top: 18px;
+}
+
+.flist-wide {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+ol.steps {
+  list-style: none;
+}
+.steps-stacked {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.demo-grid .lead {
+  margin: 12px 0 24px;
+}
+.demo-grid .form-msg .lead {
+  margin: 8px 0 0;
+}
+.form-card h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.sol-highlight {
+  background: var(--orange-tint);
+  border-color: #f8d3ae;
+}
+.sol-highlight .ico {
+  background: #fff;
+}
+.sol-large .sol :is(h2, h3) {
+  font-size: 23px;
+}
+.sol-large .sol.wide :is(h2, h3) {
+  font-size: 26px;
+}
+.card .sol-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-subtle);
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+.channel :is(h2, h3),
+.soon-card :is(h2, h3) {
+  margin-top: 10px;
+}
+
+.logos-lbl {
+  margin-top: 56px;
+}
+.logos img {
+  max-height: 56px;
+  width: auto;
+}
+.wm-serif {
+  font-family: var(--serif);
+}
+.wm-serif i {
+  font-family: var(--font-lora-italic), var(--serif);
+}
+.wm-stack {
+  font-size: 18px;
+  line-height: 1.1;
+  text-align: center;
+}
+.wm-stack small {
+  display: block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  color: #6b6252;
+}
+.addon-soon {
+  background: #eef0f6;
+  color: #5a6474;
+}
+.hotel-svg text {
+  font-family: var(--sans);
+}
+
+/* Carousel dots: small pill, 24px hit area */
+.dots {
+  gap: 0;
+}
+.dot,
+.dot.on {
+  width: 24px;
+  height: 24px;
+  background: none;
+  display: grid;
+  place-items: center;
+}
+.dot.on {
+  width: 36px;
+}
+.dot::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #c9cde0;
+  transition:
+    width 0.25s,
+    background 0.25s;
+}
+.dot.on::before {
+  width: 26px;
+  background: var(--orange);
+}
+.sbtn:hover {
+  border-color: var(--navy);
+}
+
+/* Forms: errors and the success message only exist when they apply */
+.field .err,
+.form-alert,
+.form-msg {
+  display: block;
+}
+.form-msg {
+  outline: none;
+}
+button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+.map {
+  width: 100%;
+}
+div.map {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  gap: 12px 20px;
+}
+.map .btn {
+  background: #fff;
+}
+.map a {
+  color: var(--navy);
+  text-decoration: underline;
+}
+
+.contact-list a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* Rich text block */
+.legal h2,
+.legal h3 {
+  margin: 32px 0 12px;
+}
+.legal ul,
+.legal ol {
+  margin: 0 0 14px 22px;
+  color: var(--text-muted);
+}
+.legal ul {
+  list-style: disc;
+}
+.legal a {
+  color: var(--orange-text);
+  text-decoration: underline;
+}
+.legal blockquote {
+  border-left: 3px solid var(--orange);
+  padding-left: 18px;
+}
+
+.status-page {
+  padding: 120px 0;
+  text-align: center;
+}
+.status-page .btns {
+  justify-content: center;
+  margin-top: 28px;
+}
+
+@media (max-width: 1023px) {
+  .arch-auto {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 639px) {
+  .section-compact {
+    padding: 48px 0;
+  }
+  .section-tightTop {
+    padding-top: 40px;
+  }
+  .arch-auto,
+  .flist-wide {
+    grid-template-columns: 1fr;
+  }
+  .soon-card,
+  .channel {
+    align-items: flex-start;
+  }
+}

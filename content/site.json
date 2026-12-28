@@ -1,0 +1,150 @@
+{
+  "tagline": "The complete hospitality platform · Built and supported by Codeware Limited",
+  "phone": "+880 1614 000401",
+  "whatsapp": "+880 1672 691228",
+  "email": "",
+  "address": "House #629–685, Road 12, Baitul Aman Housing Society, Adabor, Mohammadpur, Dhaka 1207",
+  "facebook": "https://www.facebook.com/CodeWareLTD/",
+  "linkedin": "https://www.linkedin.com/company/codeware-limited/",
+  "instagram": "https://www.instagram.com/codewareltd/",
+  "ctaLabel": "Book a Demo",
+  "ctaHref": "/demo",
+  "menuLabel": "Products",
+  "menuGroups": [
+    {
+      "title": "Run your property",
+      "items": [
+        {
+          "label": "PMS",
+          "description": "Property management system. Every module below is included.",
+          "href": "/pms",
+          "icon": "building",
+          "tone": "orange",
+          "badge": ""
+        }
+      ],
+      "modules": [
+        {
+          "label": "Front Desk",
+          "href": "/pms#front-office",
+          "icon": "front-desk",
+          "badge": ""
+        },
+        {
+          "label": "Housekeeping",
+          "href": "/pms#housekeeping",
+          "icon": "refresh",
+          "badge": ""
+        },
+        {
+          "label": "Asset Management",
+          "href": "/pms#modules",
+          "icon": "box",
+          "badge": "Soon"
+        },
+        {
+          "label": "Restaurant POS",
+          "href": "/restaurant-pos",
+          "icon": "pos",
+          "badge": ""
+        },
+        {
+          "label": "HR & Payroll",
+          "href": "/hr-payroll",
+          "icon": "people",
+          "badge": ""
+        },
+        {
+          "label": "Integrated Channel Manager",
+          "href": "/channel-manager",
+          "icon": "sync",
+          "badge": ""
+        }
+      ]
+    },
+    {
+      "title": "Sell your rooms",
+      "items": [
+        {
+          "label": "Hotel Website",
+          "description": "A CMS-based website with integrated booking",
+          "href": "/hotel-website",
+          "icon": "browser",
+          "tone": "orange",
+          "badge": ""
+        },
+        {
+          "label": "Booking Engine",
+          "description": "Integrated with your hotel website",
+          "href": "/booking-engine",
+          "icon": "globe",
+          "tone": "navy",
+          "badge": ""
+        },
+        {
+          "label": "Mobile App",
+          "description": "Hotel and booking apps for Android and iOS",
+          "href": "/mobile-app",
+          "icon": "phone",
+          "tone": "green",
+          "badge": ""
+        },
+        {
+          "label": "Hotel Booking Marketplace",
+          "description": "Your own multi-property travel platform",
+          "href": "/marketplace",
+          "icon": "plane",
+          "tone": "navy",
+          "badge": "New"
+        }
+      ],
+      "modules": []
+    }
+  ],
+  "navLinks": [
+    { "label": "Solutions", "href": "/solutions" },
+    { "label": "Pricing", "href": "/demo" },
+    { "label": "Security & Support", "href": "/security-support" },
+    { "label": "About", "href": "/about" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footerText": "The complete hospitality platform. Built and supported by Codeware Limited.",
+  "footerColumns": [
+    {
+      "title": "Products",
+      "links": [
+        { "label": "PMS", "href": "/pms" },
+        { "label": "Hotel Website", "href": "/hotel-website" },
+        { "label": "Booking Engine", "href": "/booking-engine" },
+        { "label": "Mobile App", "href": "/mobile-app" },
+        { "label": "Hotel Booking Marketplace", "href": "/marketplace" }
+      ]
+    },
+    {
+      "title": "PMS modules",
+      "links": [
+        { "label": "Front Desk", "href": "/pms#front-office" },
+        { "label": "Housekeeping", "href": "/pms#housekeeping" },
+        { "label": "Restaurant POS", "href": "/restaurant-pos" },
+        { "label": "HR & Payroll", "href": "/hr-payroll" },
+        { "label": "Integrated Channel Manager", "href": "/channel-manager" }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        { "label": "About", "href": "/about" },
+        { "label": "Solutions", "href": "/solutions" },
+        { "label": "Pricing", "href": "/demo" },
+        { "label": "Security & Support", "href": "/security-support" },
+        { "label": "FAQ", "href": "/faq" },
+        { "label": "Contact", "href": "/contact" }
+      ]
+    }
+  ],
+  "copyright": "Codeware Limited. All rights reserved.",
+  "legalLinks": [
+    { "label": "Privacy Policy", "href": "/privacy-policy" },
+    { "label": "Terms of Service", "href": "/terms" }
+  ]
+}
