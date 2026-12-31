@@ -69,9 +69,27 @@ TypeScript reports any step you miss.
 
 The site needs a Node server; Apache alone cannot run it.
 
-1. Set the variables from `.env.example` on the server.
-2. Point `CMS_DATA_DIR` to a folder outside the release folder, on a persistent disk, and **back it up**. It holds all CMS edits and enquiries.
-3. `npm ci && npm run build && npm start`, behind a reverse proxy with HTTPS. CMS login requires HTTPS (except on localhost).
+PM2 keeps it running (`ecosystem.config.cjs`, port 3100, local only) and Caddy serves it over HTTPS. CMS login requires HTTPS (except on localhost).
+
+First time:
+
+1. Create `.env.local` from `.env.example`. Next.js reads it for both the build and the running site.
+2. Point `CMS_DATA_DIR` to a folder outside the project, on a persistent disk, and **back it up**. It holds all CMS edits, uploads and enquiries.
+3. Build and start:
+
+   ```bash
+   npm ci && npm run build
+   pm2 start ecosystem.config.cjs
+   pm2 save && pm2 startup   # start again after a reboot
+   ```
+
+4. In the Caddyfile, send the domain to the app: `reverse_proxy 127.0.0.1:3100`.
+
+Every update:
+
+```bash
+git pull && npm ci && npm run build && pm2 reload cwhotelia-website
+```
 
 Run a single instance: the file store and page cache are local to one server. Serverless hosting such as Vercel discards the files, so it needs a database or API store first.
 
