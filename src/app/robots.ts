@@ -1,13 +1,10 @@
 import type { MetadataRoute } from 'next';
-import { SITE_URL } from '@/lib/site';
 
+/**
+ * Crawling is off for the whole site. To turn it back on, use:
+ *   rules: { userAgent: '*', allow: '/', disallow: ['/admin', '/editor', '/api/'] },
+ *   sitemap: absoluteUrl('/sitemap.xml'),
+ */
 export default function robots(): MetadataRoute.Robots {
-  return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-      disallow: ['/admin', '/editor', '/api/'],
-    },
-    sitemap: `${SITE_URL}/sitemap.xml`,
-  };
+  return { rules: { userAgent: '*', disallow: '/' } };
 }
